@@ -1,8 +1,9 @@
 Welcome to the AHK-Studio wiki!
 I hope to re-create my google code wiki here but I am not too sure how long that will take.  Click [here](https://code.google.com/p/ahk-studio/) to go there for the time being.
 
-
-<div class="amara-embed" data-height="480px" data-width="854px" data-url="https://www.youtube.com/watch?v=YCI4T09L7OI&list=PL4-3WUfg7gqFviGGDt1SPj_6v3rTCIZiR&index=1">
+<script type="text/javascript" src='http://amara.org/embedder-iframe'>
+</script>
+<div class="amara-embed" data-height="480px" data-width="854px" data-url="https://www.youtube.com/watch?v=YCI4T09L7OI">
 </div>
 <iframe width="854" height="510" src="//www.youtube.com/embed/YCI4T09L7OI" frameborder="0" allowfullscreen></iframe>
 
