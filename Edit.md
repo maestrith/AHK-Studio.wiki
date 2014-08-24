@@ -1,0 +1,72 @@
+###Auto Insert
+By default ( enters ), { enters }, < enters >, ' enters ', " enters ", and enters . This dialog will allow you to edit that functionality
+
+###Compare
+When you have 2 or more edit windows available it will compare them and show the differences
+
+###Copy
+Copies the currently selected text to the clipboard.
+
+###Cut
+Cuts the currently selected text to the clipboard.
+
+###Duplicate Line
+Creates a duplicate of the line that your caret is in, or if you have text selected it will duplicate that.
+
+###Edit Replacements
+Shows a dialog to add replacement text to. Eg. (g,Gui) would replace lower case g with Gui if you type (" ",",",or "(") after it.
+
+###Find
+Searches through all of the Segments under the current Project for specified text and displays the results. Select the result you wish to jump to and press enter.
+
+###Fix Indent
+This option is mainly used for those who decide to turn off Auto Fix Indentation. It indents your code by Blocks (code between { and })
+
+###FTP Servers
+Dialog for adding your own FTP servers so that you can upload your code using File/Upload
+
+###Jump To Project
+Opens the Omni-Search window with ^ pre-entered
+
+###Jump To Segment
+Opens the Omni-Search window with ^ pre-entered
+
+###Menu Editor
+Allows you can re-arrange the menus and add hotkeys to any menu item
+
+###Next Found
+Jumps to the next selected text.
+
+###Paste
+Pastes the contents of your clipboard into the current Segment or Project at the caret position.
+
+###Personal Variable List
+Allows you to add your own personal variables to the program so when you type it will bring them up along with the standard commands.
+
+###Previous Found
+Jumps to the previous selected text.
+
+###Quick Find
+Sets focus to the Quick Find edit control. This searches through the current segment using normal or Regex search.
+
+###Redo
+Same as Ctrl+Y
+
+###Replace Selected
+Brings up an InputBox to enter a phrase to replace all selected text.
+
+###Restore Current File
+Brings up a dialog containing all of the backup files of the current Segment. You can browse through the list of backed up Segments and then you can restore them to a previous state.
+
+###Theme
+Use this to create, save, export, and import Themes.
+![Theme.PNG](http://www.maestrith.com/files/AHKStudio/Theme.PNG)
+
+###Toggle Comment Line
+Adds or removes ; at the beginning of a line.
+
+###Undo
+Reverts to a previous point in the document history
+
+###Widths
+Dialog to resize the Project Explorer and Code Explorer
