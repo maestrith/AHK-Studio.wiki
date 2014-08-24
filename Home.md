@@ -3,7 +3,7 @@ I hope to re-create my google code wiki here but I am not too sure how long that
 
 There are a few short videos [Here](https://www.youtube.com/watch?v=YCI4T09L7OI&list=PL4-3WUfg7gqFviGGDt1SPj_6v3rTCIZiR)
 
-[File Menu](https://github.com/maestrith/AHK-Studio/wiki/File)  [Edit Menu](https://github.com/maestrith/AHK-Studio/wiki/Edit)
+[File Menu](https://github.com/maestrith/AHK-Studio/wiki/File) [Edit Menu](https://github.com/maestrith/AHK-Studio/wiki/Edit) [Quick Find Settings Menu](https://github.com/maestrith/AHK-Studio/wiki/Quick-Find-Settings) [Options](https://github.com/maestrith/AHK-Studio/wiki/Options) [Tools Menu](https://github.com/maestrith/AHK-Studio/wiki/Tools) [Special Menu](https://github.com/maestrith/AHK-Studio/wiki/Special-Menu) [Help Menu](https://github.com/maestrith/AHK-Studio/wiki/Help)
 
 
 Quickly write and test your scripts with ease
