@@ -1,0 +1,38 @@
+###Auto Set Area On Quick Find
+When using the Quick Find hotkey or Edit/Quick Find it will automatically set the selection to search in if you have text selected
+
+###Autocomplete Enter Newline
+When enabled and you press enter rather than tab to auto complete an item it will add a newline
+
+###Center Caret
+When scrolling down a large document the caret will stay centered vertically
+
+###Disable Close On Save
+When you save a program and it is still running it will kill the process. This stops that.
+
+###Hide Code Explorer
+Hides the Code Explorer (Right side window)
+
+###Hide Project Explorer
+Hides the Project Explorer (Left side window)
+
+###Highlight Current Area
+Can be buggy! Highlights the current indentation
+
+###Show Caret Line
+Highlights the current row your caret is in
+
+###Show EOL
+Shows EOL characters
+
+###Show WhiteSpace?
+Shows the whitespace characters
+
+###Small Icons
+Reduces the size of the icons in the toolbars
+
+###Tab Width
+Shows a dialog to set the number of spaces each tab will consume
+
+###Virtual Space
+Allows you to edit past the end of a line ==Word Wrap Removes the horizontal scroll bar and wraps the lines of text
