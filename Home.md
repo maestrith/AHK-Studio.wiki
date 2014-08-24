@@ -1,12 +1,11 @@
 Welcome to the AHK-Studio wiki!
 I hope to re-create my google code wiki here but I am not too sure how long that will take.  Click [here](https://code.google.com/p/ahk-studio/) to go there for the time being.
 
-<script type="text/javascript" src='http://amara.org/embedder-iframe'>
+<script type="text/javascript" src="http://s3.amazonaws.com/s3.www.universalsubtitles.org/embed.js">
+  ({
+       video_url: "https://www.youtube.com/watch?v=YCI4T09L7OI"
+  })
 </script>
-<div class="amara-embed" data-height="480px" data-width="854px" data-url="https://www.youtube.com/watch?v=YCI4T09L7OI">
-</div>
-<iframe width="854" height="510" src="//www.youtube.com/embed/YCI4T09L7OI" frameborder="0" allowfullscreen></iframe>
-
 [File Menu](https://github.com/maestrith/AHK-Studio/wiki/File)
 
 
