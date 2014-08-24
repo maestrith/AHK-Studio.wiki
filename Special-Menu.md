@@ -52,8 +52,14 @@ Moves the selected lines down one line
 ###Move Selected Lines Up
 Moves the selected lines up one line
 
+###Next File
+Jumps to the next file in your Code Explorer
+
 ###Omni Search
 Opens up the Omni-Search window with nothing entered
+
+###Previous File
+Jumps to the previous file in your Code Explorer
 
 ###Quick Scintilla Code Lookup
 Displays Scintilla codes for you to select. If you have entered some text it will search for codes with that text in them
@@ -67,7 +73,7 @@ When you have multiple selections it will remove the current one
 ###Remove Spaces From Selected
 Removes all spaces from selected text
 
-###Remove Spaces From Around Commas
+###RemoveSpacesFromAroundCommas
 Removes spaces from around the commas in the selected text
 
 ###Scintilla Code Lookup
