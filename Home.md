@@ -1,5 +1,4 @@
 Welcome to the AHK-Studio wiki!
-I hope to re-create my google code wiki here but I am not too sure how long that will take.  Click [here](https://code.google.com/p/ahk-studio/) to go there for the time being.
 
 There are a few short videos [Here](https://www.youtube.com/watch?v=YCI4T09L7OI&list=PL4-3WUfg7gqFviGGDt1SPj_6v3rTCIZiR)
 * [File Menu](https://github.com/maestrith/AHK-Studio/wiki/File)
