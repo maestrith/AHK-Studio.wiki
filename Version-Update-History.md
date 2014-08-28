@@ -81,7 +81,7 @@ Fixed:
 ###0.100.89
 Fixed: Reported by GeekDude
 -ATTENTION! A new version of SciLexer.dll will be downloaded.
-- ' characters will not trigger "" style.
+-"'" characters will not trigger "" style.
 ###0.100.88
 Fixed: Reported by GeekDude
 -Scratch pad and auto-indent issues
