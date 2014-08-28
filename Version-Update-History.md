@@ -1,24 +1,24 @@
-0.101.11
+===0.101.11===
 Added:
 -Options/Warn Overwrite On Export
-0.101.10
+===0.101.10===
 Fixed:
 -Added in proper offsets for utf-8 characters for searches and Code Explorer/Omni-Search
 Fixed:
 -Small issue with Edit/Find using Search In All Files
-0.101.9
+===0.101.9===
 Fixed:
 -PLEASE!!! download the update. I had forgotten to add the date to the Commands.xml and it was re-downloading it every time you run the program.  Thank you.
 Changed:
 -Changed the online help from Google Code to Github
-0.101.8
+===0.101.8===
 Added: Suggested by djvj
 -Previous/Next file wraps around.
 Fixed:
 -Variable %var% and %error state re-added to themes
 Added: Reported by GeekDude
 -Numput and Numget were not a part of the highlight
-0.101.7
+===0.101.7===
 Changed: Suggested by djvj
 -full path name in the caption bar
 -* for edited file is at the beginning of the filename rather than the end.
@@ -26,285 +26,285 @@ Added: Suggested by djvj
 -Character count in status bar
 -Jump between files using the back/forward buttons on your mouse
 -File state changed outside of AHK Studio can be changed inside of AHK Studio
-0.101.6
+===0.101.6===
 Added: Suggested by Don Corleon
 -Ability to turn off the auto advance on "
-0.101.5
+===0.101.5===
 Fixed: Reported by Don Corleon
-0.101.4
+===0.101.4===
 Added:
 -When you remove a file from your project and then upload the changes to github it will remove the file from your repo
-0.101.3
+===0.101.3===
 Removed:
 -A bunch of old commented code and a function that was not used
-0.101.2
+===0.101.2===
 Added: Suggested by Don Corleon
 -Directory structure is kept when using GitHub Repositories
-0.101.1
+===0.101.1===
 Changed:
 -Github integration.  Works nearly the same, but the background has totally changed for the better
-0.101.0
+===0.101.0===
 Fixed: Reported by Don Corleon
 -Hotkey for Run was causing Scratch Pad to lock up 
-0.100.99
+===0.100.99===
 Adding:
 -Github Repository: Tools/Github Repository
-0.100.98
+===0.100.98===
 Fixed: Reported by KeyboardCat
 -Context Sensitive Help was not displaying the correct information.
-0.100.97
+===0.100.97===
 Fixed:
 -Ctrl+H: added NumGet and a few of the built in functions to the list
-0.100.96
+===0.100.96===
 Added:
 -Remove Code Vault entries
-0.100.95
+===0.100.95===
 Changed:
 -Enable Close On Save rather than Disable Close On Save
-0.100.94
+===0.100.94===
 Fixed: Reported by GeekDude
 -Includes can have #Include %A_LineFile%\.. in them and not create a file called ..
-0.100.93
+===0.100.93===
 Added: Suggested by Run1e
 -Pressing " twice will cause it to move to the end of the ""
-0.100.92
+===0.100.92===
 Fixed: Reported by GeekDude
 -Creating new files was causing an issue
-0.100.91
+===0.100.91===
 Added: Suggested by Don Corleon
 -Sort Menu Items Alphabetically
-0.100.90
+===0.100.90===
 Fixed:
 -Code Vault
 -Hotkeys work in Scratch Pad.
 -Quick Find Multi Line
-0.100.89
+===0.100.89===
 Fixed: Reported by GeekDude
 -ATTENTION! A new version of SciLexer.dll will be downloaded.
 - ' characters will not trigger "" style.
-0.100.88
+===0.100.88===
 Fixed: Reported by GeekDude
 -Scratch pad and auto-indent issues
-0.100.87
+===0.100.87===
 Added:
 -File/Export: Remembers the last directory that you exported the file to.
-0.100.86
+===0.100.86===
 Updated:
 -Edit Replacements: Select a replacement and edit the replacement value and it will update.
 Added: With ideas from AtmaX
 -Replacements can now contain additional inputs.
 Added:
 -Auto Set Area On Quick Find
-0.100.85
+===0.100.85===
 Added:
 -When you have multiple displayed duplicates (white boxes around text) Ctrl+Shift+Click will select them.
-0.100.84
+===0.100.84===
 Improved:
 -Open,New,Close Hopefully fixed the incorrect file displayed.
-0.100.83
+===0.100.83===
 Changed: Suggested by GeekDude &amp; Don_Corleon
 -Resizable Scratch Pad
-0.100.82
+===0.100.82===
 Added: Suggested by tidbit
 -Options/Highlight Current Area: Highlights areas by indentation.
-0.100.81
+===0.100.81===
 Fixed:
 -Closing files now clears out all of the Segments from the Omni Search
 Added:
 -Special Menu/Words In Document: Displays all words in a document longer than 2 letters.
-0.100.80
+===0.100.80===
 "Fixed:" Reported by GeekDude
 -Clicking on custom toolbar buttons was causing an issue
-0.100.79
+===0.100.79===
 Added: Suggested by GeekDude
 Options/Disable Close On Save
-0.100.78
+===0.100.78===
 Removed:
 -left in a msgbox.
 -Auto Menu only triggers if there is no ,
-0.100.77
+===0.100.77===
 Added: Suggested by GeekDude
 -Quick Find Regex Setting for Multi-Line
-0.100.76
+===0.100.76===
 Added:
 -Hotkey display in Omni-Search for menu items
-0.100.75
+===0.100.75===
 Added:
 -Delete Matching Brace
-0.100.74
+===0.100.74===
 Fixed: Reported by GeekDude
 -Paste into Scratch Pad did not auto-indent
-0.100.73
+===0.100.73===
 Added:
 -In the find window there is now a toggle comment which will comment out the line that the text is found in.
-0.100.72
+===0.100.72===
 Changed: NOTICE! New Scilexer.dll will be downloaded
 -Fixed an error that was causing multi-line comment blocks to end pre-maturely
 -Updated to SciLexer v. 3.4.4 which gave me the ability to remove some code
-0.100.71
+===0.100.71===
 Added:
 -Special Menu:Highlight to Matching Brace
-0.100.70
+===0.100.70===
 Changed:
 -Help window will popup at a slightly different size
-0.100.69
+===0.100.69===
 Changed: Reported by KeyboardCat
 -Files in an error state can not be edited properly
-0.100.68
+===0.100.68===
 Added: Suggested by joedf
 -Help window will be maximized if the main window is max
-0.100.67
+===0.100.67===
 Added:
 -Help/Command Help: Looks up the command in the help file
-0.100.66
+===0.100.66===
 Changed: Reported by KeyboardCat
 -Adding segments that already exist causes major problems.
-0.100.65
+===0.100.65===
 Added: Suggested by KeyboardCat
 -Currently selected file will be in the Window Title.
-0.100.64
+===0.100.64===
 Added:
 -Search in multiple selecions: http://i.imgur.com/LATm2TA.gif
 Suggested by KeyboardCat:
 -Special Menu/Remove Current Selection
-0.100.63
+===0.100.63===
 Issue reported by KeyboardCat
 -Code explorer causing memory overload
-0.100.62
+===0.100.62===
 Fixed: Reported by GeekDude
 -Folding was causing position issues
-0.100.61
+===0.100.61===
 Changed:
 -RemoveSpacesFromAroundCommas: now removes all spaces at once.
-0.100.60
+===0.100.60===
 Fixed: Reported by GeekDude
 -Files with #includes that have / in the path were not opening correctly
-0.100.59
+===0.100.59===
 Added:
 -With multiple duplicate text selected pressing Ctrl+A will select all duplicates
-0.100.58
+===0.100.58===
 Added: Suggested by Run1e
 -Show multiple duplicates (3 or more characters)
 -Select Next Duplicate
-0.100.57
+===0.100.57===
 Added:
 -Virtual Space
 -Export: Creates a compiled AHK file with all includes and saves it to the specified file.
-0.100.56
+===0.100.56===
 Fixed:
 -Reduced flicker when moving lines up and down
 Fixed: Reported by GeekDude
 -lines that start with ;{ would indent
-0.100.55
+===0.100.55===
 Changed:
 -Scratch Pad:Pressing escape when autocomplete is visible will not close the scratch pad
-0.100.54
+===0.100.54===
 Fixed: Found by GeekDude
 -Adding {} on a blank line was not causing edited indicator to show.
 Added: Suggested by hunter99
 -Edit/Widths: Sliders for Project and Code Explorers
 -Edit/Compare: Compares 2 or more files being viewed in AHK Studio (Must have multiple scintilla windows open)
 -Clear Line Status: Clears all visible Projects status
-0.100.53
+===0.100.53===
 Fixed: Reported by geekdude
 -() issue
-0.100.52
+===0.100.52===
 Updated:
 -SciLexer.dll
-0.100.50
+===0.100.50===
 Changed:
 -Special Menu/Code Vault: Defaults to the treeview and hitting enter with the code name highlighted inserts the code.
 -File/Previous Scripts: Is now searchable
-0.100.49
+===0.100.49===
 Added: Suggested by tidbit
 -Special Menu/Tab To Next Comma and Tab To Previous Comma
-0.100.48
+===0.100.48===
 Added: Suggested by GeekDude
 -Options/Tab Width
 -Edited lines indicator working with multiple selections
-0.100.47
+===0.100.47===
 Added: Suggested by Jigga
 -Hide the Project Explorer
 -Zoom state is saved
-0.100.46
+===0.100.46===
 Updated:
 -Special Menu/Toggle Multiple Line Comment: It now actually toggles
 -Edited lines notification is a bit more accurate
 -Omni-Search: Some of your searches may come up differently
-0.100.45
+===0.100.45===
 Fixed:
 -Adding Segments was causing an issue.
-0.100.44
+===0.100.44===
 Added: Suggested by tidbit
 -Edited lines are marked
 -Special Menu/Clear Line Status
-0.100.43
+===0.100.43===
 Added:
 -RemoveSpacesFromAroundCommas: mostly for me.
-0.100.42
+===0.100.42===
 Changed: Reported by Run1e
 -Removed the Ctrl+Alt+P hotkey
-0.100.41
+===0.100.41===
 Changed:
 -Increased the timer for the auto menu so that it is more reliable
-0.100.40
+===0.100.40===
 Added: Suggested by AfterLemon
 -Options/Autocomplete Enter Newline: Automatically goes to a new line after auto-completing with enter
 -Selected count
-0.100.39
+===0.100.39===
 Added: Suggested by Ronins
 -Special Menu/Refresh Code Explorer: You can still right click to refresh, but this gives you the ability to have a hotkey
 -File/Run As:Allows you to run programs using A32, U32, and U64
-0.100.38
+===0.100.38===
 Added:
 -Special Menu/Code Vault:Create Segment option.
-0.100.37
+===0.100.37===
 Added: Suggested by Ronins
 -Options/Hide Code Explorer:Frees up some room.
 -File/Previous Scripts:Closed files will appear here
-0.100.36
+===0.100.36===
 Changed:
 -Pressing Escape when having multiple selections active will clear all selections other than the main.
 -Quick Find will select the next match after the caret.
-0.100.35
+===0.100.35===
 Added:
 -File/Debug Current Script
-0.100.34
+===0.100.34===
 Added:
 -Set Breakpoint: Click to the right of the line number to add/remove a breakpoint for debugging.
-0.100.33
+===0.100.33===
 Fixed:
 -Adding buttons to the toolbars was causing an issue
 -Omni_Search:Re-added in the path for ^file search
-0.100.32
+===0.100.32===
 Changed:
 -Quick Find:Now all you need to do is enter a search term and press Enter to skip to the next found. Shift+Enter jumps to the previous found.
 -Debugging:Added some functionality
 Added:
 -OutputDebug support: Not quite as stable as I would like it, but I need some feedback to see if it works for others
-0.100.31
+===0.100.31===
 Added:
 -StdOut support (I hope)
-0.100.30
+===0.100.30===
 Changed:
 -Omni-Search: Search improvements.
 -Check For Update:Should only allow updates if there is an update.
-0.100.29
+===0.100.29===
 Re-Added:
 -Code Explorer: with new features: Right Click to Refresh
-0.100.28
+===0.100.28===
 Added: Suggested by GeekDude
 -Edit/Previous Found:
-0.100.27
+===0.100.27===
 Fixed: Reported by Run1e
 -Launching Omni-Search from Omni-Search was causing an issue.
 -Themes were messed up.
 Added: Suggested by Run1e
 -Control+Backspace in Omni-Search deletes back a word
-0.100.26
+===0.100.26===
 Added: Suggested by Run1e
 -Special Menu/Create Launcher: Creates an exe that you can add to your taskbar.
-0.100.25
+===0.100.25===
 Removed:
 -Code Explorer
 Replaced with:
@@ -320,7 +320,7 @@ Hotkeys for Omni Search:
 ---@ it will filter to menu items
 ---^ it will filter to files
 ---&amp; it will filter to hotkeys
-0.100.24
+===0.100.24===
 Where to begin:
 Fixed: Reported by GeekDude
 -Auto Add: was not adding at all.(sorry)
@@ -328,331 +328,331 @@ Fixed:
 -Edit/Find:Without regex was causing an issue
 Added:
 -Methods to Classes: Code Explorer now has methods under the classes
-0.100.23
+===0.100.23===
 Edited: Reported by Andy Anderson
 -Version number: I accidently hard coded the version number. Sorry
-0.100.22
+===0.100.22===
 Changed: Suggested by GeekDude
 -Treeview selecting files was acting odd
 -Auto indent was happening without full auto
 Added: Suggested by GeekDude (and others)
 -Edit/Auto Insert: Setup which keys will automatically add another eg () {} &lt;&gt; "" ''
-0.100.21
+===0.100.21===
 Fixed:
 -%variables% after a , were not coloring correctly
 Added: Suggested by GeekDude
 -Class Extensions are found
 -File edited notification
-0.100.20
+===0.100.20===
 Added:
 -Duplicate hotkeys will show a messagebox
 Changed:
 -Color entry in hex mode using RGB rather than BGR
 -Change Brace Highlight Color
-0.100.19
+===0.100.19===
 Fixed: Reminded by joedf
 -Default font has been updated to work with the new scheme
 -Add Spaces before, after, and before and after commas
 Changed:
 -Size and look of the Omni Search box
-0.100.18
+===0.100.18===
 Added: Suggested by Run1e (but not complete as of yet)
 -Hotkeys are Control+Alt+O for the Omni Search,Alt+Shift+O for the Menu Search, and Alt+Shift+O for the File Search
 -Special Menu/Omni Search,Menu Search,File Search:Type in a search query for a @menu item or a ^filename and it will find it for you
-0.001.17
+===0.001.17===
 Merged this project with GitHub. I hope to keep it up to date.
-0.001.16
+===0.001.16===
 Added: Option to have it off suggested by Run1e
 -Options/Center Caret
-0.001.15
+===0.001.15===
 Changed:
 -Special Menu/Split Code: You can select Multiples
-0.001.14
+===0.001.14===
 Fixed:
 -It is no longer required to re-start the program to publish, or upload your scripts.  Sorry about that.
-0.001.13
+===0.001.13===
 Added:
 -Split Code: Helps with splitting code
-0.001.12
+===0.001.12===
 Changed: Suggested by tomoe_uehara
 -Slight GUI Changes for Help/About and Edit/Menu Editor
 -Improved hotkey detection
-0.001.11
+===0.001.11===
 Changed: Suggested by tomoe_uehara
 -Hotkeys pick up the modifier keys
-0.001.10
+===0.001.10===
 Added: Suggested by Sanctus
 -Variable colors %variable% are different to normal text colors, and if you do not define a variable properly there is now an error state
 NOTICE!!!
 -Scilexer will re-download as I had to update it to get the variable coloring to work :)
-0.001.9
+===0.001.9
 Added: Suggested by joedf
 -Display Style At Caret: Edit/Theme under Options.
-0.001.8
+===0.001.8
 Added: Suggested by GeekDude
 -Selecting Edit file before the program is open now works.
-0.001.7
+===0.001.7
 Fixed:
 -Code Vault: Was not pasting into the script.
-0.001.6
+===0.001.6
 Added:
 -Code Explorer: Displays functions, labels, hotkeys, and classes in a treeview to the right
 Fixed:
 -Multiple edit window issue
 -Flashing gui on resize
-0.001.5
+===0.001.5
 Changed: Suggested by Don Corleon
 -Code vault saves when you close the window.
-0.001.4
+===0.001.4
 Changed: Suggested by tomoe_uehara
 -Brace Highlight is done before and after ({&lt;[
-0.001.3
+===0.001.3
 Added: Suggested by tomoe_uehara
 -Download Error Checking
-0.001.2
+===0.001.2
 Fixed:
 -When adding a { on a line by itself it was causing an issue.
-0.001.1
+===0.001.1
 Added: Suggested by budRich
 -Notification when exporting themes.
-0.001.0
+===0.001.0
 Moving from Alpha to Beta:
 -I think it is time.  Let me know if you find any issues
-0.000.001.71
+===0.000.001.71===
 Changed: Suggested by GeekDude
 -Quick Find requires an enter to do the search
-0.000.001.70
+===0.000.001.70===
 Changed:
 -Special Menu/Code Vault: Resized the window a bit
-0.000.001.69
+===0.000.001.69===
 Fixed: Reported by GeekDude
 -Using arrow keys while using Quick Find was causing an issue
-0.000.001.68
+===0.000.001.68===
 Added: Suggested by tomoe_uehara
 -Matching Brace Highlighting
 -Highlight Nearest Brace
-0.000.001.67
+===0.000.001.67===
 Added:
 -Exporting of themes
 -Importing of themes
-0.000.001.66
+===0.000.001.66===
 Added:
 -Special Menu/Code Vault: A place to store your code snippets
-0.000.001.65
+===0.000.001.65===
 Added: Suggested by halfblake
 -Double Clicking on the Systray Icon will show the main GUI
-0.000.001.64
+===0.000.001.64===
 Re-Ordered:
 -Changed the way that the code is layed out.
-0.000.001.63
+===0.000.001.63===
 Added:
 -Special/Sort Selected: Select some text, tell it how to sort it, and replace the selected when you have it the way you want it.
 Fixed:
 -Commands were not showing up in the drop down lists
-0.000.001.62
+===0.000.001.62===
 Changed:
 -Highlight Colors
-0.000.001.61
+===0.000.001.61===
 Fixed:
 -Quick Search will work if your search area starts at 0
 -Renamed Quick Search to Quick Find
 -Edit/Replace Selected will now convery `r,`n,\r,\n to actual Chr(13)
-0.000.001.60
+===0.000.001.60===
 Fixed:
 -Remove Current Segment working again.
-0.000.001.59
+===0.000.001.59===
 Fixed:
 -Publish works faster now
-0.000.001.58
+===0.000.001.58===
 Added:
 -Scratch Pad has all of the features that the main editors have.
-0.000.001.57
+===0.000.001.57===
 Added:
 -MsgBox Creator
-0.000.001.56
+===0.000.001.56===
 Changed: Reported by GeekDude
 -Main files will not have the includes stripped from them to load the files
-0.000.001.55
+===0.000.001.55===
 Added: Thanks to GeekDude
 -The ability to set AHK Studio as Default Editor (Must run the program as Admin though)
-0.000.001.54
+===0.000.001.54===
 Added:
 -Options/Small Icons to change the size of the toolbar icons
-0.000.001.53
+===0.000.001.53===
 Added:
 -Run Selected Text
-0.000.001.52
+===0.000.001.52===
 Fixed: Reported by GeekDude
 -You could try to move top level menu items up higher
-0.000.001.51
+===0.000.001.51===
 Added: With a lot of input from GeekDude
 -Scratch Pad
-0.000.001.50
+===0.000.001.50===
 Fixed:
 -Menu Creator
-0.000.001.49
+===0.000.001.49===
 Fixed:
 -Debugging was not cleanly disconnecting from scripts
-0.000.001.48
+===0.000.001.48===
 Fixed:
 NOTICE!
 SciLexer.dll will download
 -AutoComplete was coming up at position 0 and causing issues
 -Folding Issues
-0.000.001.47
+===0.000.001.47===
 Fixed: Reported by Ex0r
 -Theme options need to be clicked or press enter to activate
-0.000.001.46
+===0.000.001.46===
 Fixed:
 -File Loading too many files
-0.000.001.45
+===0.000.001.45===
 Fixed:
 -Find
-0.000.001.44
+===0.000.001.44===
 Added:
 Using left and right with multiple Selections will adjust the other selections.
-0.000.001.43
+===0.000.001.43===
 Fixed: Reported by GeekDude
 -Separators were not re-loading
-0.000.001.42
+===0.000.001.42===
 NOTICE!
 -There has been an update to the SciLexer.dll file
 --It will be downloading a new version.
 Changed:
 -Auto-Indent was not quite as good as I had hoped
-0.000.001.41
+===0.000.001.41===
 Fixed: Reported by GeekDude
 -Restoring from backups works with Unicode
-0.000.001.40
+===0.000.001.40===
 Added: Suggested by budRich
 -Hex Code Color Editing.
-0.000.001.39
+===0.000.001.39===
 Fixed:
 -When downloading themes it will update with the name of the theme and author in the theme window
-0.000.001.38
+===0.000.001.38===
 Fixed: Reported by GeekDude
 -Unicode Errors
-0.000.001.37
+===0.000.001.37===
 Fixed:
 -Debugging will select the error in your script
-0.000.001.36
+===0.000.001.36===
 Fixed: Reported by budRich
 -File opening errors
-0.000.001.35
+===0.000.001.35===
 Added:
 -Debugging will select an error when present (most of the time.)
-0.000.001.34
+===0.000.001.34===
 Fixed:
 -Rebar bands will remember where they were and what size they were
-0.000.001.33
+===0.000.001.33===
 Fixed:
 -issue with Context Sensitive Help
-0.000.001.32
+===0.000.001.32===
 Added:
 -Debugging
-0.000.001.31
+===0.000.001.31===
 Changed:
 -When using the quick find hotkey or menu item it will automatically set the selection that is current
-0.000.001.30
+===0.000.001.30===
 Added:
 -Icon in the dll
-0.000.001.29
+===0.000.001.29===
 Fixed: Reported by GeekDude
 -Toggled menu items were not functioning properly
-0.000.001.28
+===0.000.001.28===
 Added:
 -Clear selection
-0.000.001.27
+===0.000.001.27===
 Added:
 -The ability to add Menu Functions as buttons
-0.000.001.26
+===0.000.001.26===
 Added:
 -The ability to add Quick Launch icons
-0.000.001.25
+===0.000.001.25===
 Changed: Suggested by GeekDude
 -Multi-line variables using () do not indent when using auto-indent
 Fixed:
 -Changing theme will also fix the file explorer
-0.000.001.24
+===0.000.001.24===
 Fixed: reported by GeekDude
 -Could not type { in the quick search bar
-0.000.001.23
+===0.000.001.23===
 Added:
 -Download Theme
-0.000.001.22
+===0.000.001.22===
 Added: Requested by GeekDude
 -Show White Space
-0.000.001.21
+===0.000.001.21===
 Added:
 -Restore Current File
-0.000.001.20
+===0.000.001.20===
 Fixed: Reported by GeekDude
 -Exit
-0.000.001.19
+===0.000.001.19===
 Added:
 -Custom Highlight Text
 Fixed: reported by GeekDude
 -Icon Browser was not resetting properly
 -Added -refresh for the icon browser
-0.000.001.18
+===0.000.001.18===
 Added:
 -Control+Click on a toolbar button to change its icon. Can be images, or icons from other files.
 -Personal Variable List
-0.000.001.17
+===0.000.001.17===
 Fixed: Repored by GeekDude
 -Toolbar causing instability issues.
-0.000.001.16
+===0.000.001.16===
 Fixed: Repored by GeekDude
 -Unicode.
-0.000.001.15
+===0.000.001.15===
 Fixed: reported by GeekDude
 -Show caret line was not displaying in the theme editor
-0.000.001.14
+===0.000.001.14===
 Added:
 -Gist Posting.
-0.000.001.13
+===0.000.001.13===
 Added:
 NOTE!! you will need to go to Edit/Theme and click on  reset to default for EOL colors to work properly.
 -Options menu for a few quick set options.
-0.000.001.12
+===0.000.001.12===
 Added:
 -Partial theme editing.
-0.000.001.11
+===0.000.001.11===
 Added:
 -Fix Indent on delete of a { or }
 -Uploads :)
-0.000.001.10
+===0.000.001.10===
 Added:
 -When using Move Selected Lines Up/Down I added a timer when using Full Auto because it was causing issues.
-0.000.001.9
+===0.000.001.9======
 Added:
 -Create Segment From Selected
-0.000.001.8
+===0.000.001.8======
 Changed: Suggested by GeekDude
 -Indentation
-0.000.001.7
+===0.000.001.7======
 Added:
 -Auto-Indent
 -lots of bug fixes...and some bugs I am sure
-0.000.001.6
+===0.000.001.6======
 Changed:
-0.000.001.5
+===0.000.001.5======
 Changed:
 -Check for update=Auto update
-0.000.001.4
+===0.000.001.4======
 Fixed:
 -Menus getting doubled after move
-0.000.001.3
+===0.000.001.3======
 Fixed: suggested by GeekDude
 -Settings were not saved on auto-update
 -Menu editing advice
-0.000.001.2
+===0.000.001.2======
 Fixed:
 -Menu editor was jumpy.
 -Menu items are moved above the parent when Ctrl+Left
 -Height of the Quick Search band is variable
-0.000.001.1
+===0.000.001.1======
 Added:
 -Quick Search
-0.000.001.0
+===0.000.001.0======
 -Pre-Pre-Pre-Alpha
