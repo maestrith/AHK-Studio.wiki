@@ -1,6 +1,9 @@
 AHK Studio has some features that are not part of menu items.
 
 ## Selecting Multiple Duplicates:
+Pressing Ctrl+Shift+LButton will select duplicates
+Ctrl+A will select all duplicates
+Alt+F3 (by default) will select the next duplicate
 ![Duplicate Selection](http://i.imgur.com/ngXMT03.gif)
 ## Skip indexing files:
 At the end of a line that has an #include you can add a space ;* and it will skip that file (Reload required)
