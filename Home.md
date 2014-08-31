@@ -9,6 +9,7 @@ There are a few short videos [Here](https://www.youtube.com/watch?v=YCI4T09L7OI&
 * [Tools Menu](https://github.com/maestrith/AHK-Studio/wiki/Tools)
 * [Special Menu](https://github.com/maestrith/AHK-Studio/wiki/Special-Menu)
 * [Help Menu](https://github.com/maestrith/AHK-Studio/wiki/Help)
+* [Scratch Pad](https://github.com/maestrith/AHK-Studio/wiki/Scratch-Pad)
 
 ##There are some features that do not have menu items.
 [They can be found here](https://github.com/maestrith/AHK-Studio/wiki/Features-without-menu-items)
