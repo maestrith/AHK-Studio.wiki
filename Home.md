@@ -11,6 +11,7 @@ There are a few short videos [Here](https://www.youtube.com/watch?v=YCI4T09L7OI&
 
 ##There are some features that do not have menu items.
 [They can be found here](https://github.com/maestrith/AHK-Studio/wiki/Features-without-menu-items)
+
 Quickly write and test your scripts with ease
 Download it [Here](http://www.maestrith.com)
 
