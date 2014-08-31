@@ -5,6 +5,7 @@ There are a few short videos [Here](https://www.youtube.com/watch?v=YCI4T09L7OI&
 * [Edit Menu](https://github.com/maestrith/AHK-Studio/wiki/Edit)
 * [Quick Find Settings Menu](https://github.com/maestrith/AHK-Studio/wiki/Quick-Find-Settings)
 * [Options](https://github.com/maestrith/AHK-Studio/wiki/Options)
+* [Auto Indent](https://github.com/maestrith/AHK-Studio/wiki/Auto-Indent)
 * [Tools Menu](https://github.com/maestrith/AHK-Studio/wiki/Tools)
 * [Special Menu](https://github.com/maestrith/AHK-Studio/wiki/Special-Menu)
 * [Help Menu](https://github.com/maestrith/AHK-Studio/wiki/Help)
