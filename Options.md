@@ -1,3 +1,6 @@
+###Auto Advance Quote
+If your caret is to the left of a quotation mark "|" it will advance it to the end.
+	
 ###Auto Set Area On Quick Find
 When using the Quick Find hotkey or Edit/Quick Find it will automatically set the selection to search in if you have text selected
 
@@ -7,8 +10,11 @@ When enabled and you press enter rather than tab to auto complete an item it wil
 ###Center Caret
 When scrolling down a large document the caret will stay centered vertically
 
-###Disable Close On Save
-When you save a program and it is still running it will kill the process. This stops that.
+###Check For Edited Files On Focus
+If a file is edited while you are away from AHK Studio and focus is set back to it, it will popup with a dialog asking if you want to update your code to the new contents.
+	
+###Enable Close On Save
+When you save a program and it is still running it will kill the process.
 
 ###Hide Code Explorer
 Hides the Code Explorer (Right side window)
@@ -29,10 +35,16 @@ Shows EOL characters
 Shows the whitespace characters
 
 ###Small Icons
-Reduces the size of the icons in the toolbars
+Reduces the size of the icons in the toolbars.
 
 ###Tab Width
-Shows a dialog to set the number of spaces each tab will consume
+Shows a dialog to set the number of spaces each tab will consume.
 
 ###Virtual Space
 Allows you to edit past the end of a line ==Word Wrap Removes the horizontal scroll bar and wraps the lines of text
+
+###Warn Overwrite On Export
+Asks if you are sure you want to overwrite the file.
+
+###Word Wrap
+Enables word wrap.
