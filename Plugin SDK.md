@@ -11,3 +11,4 @@
     `}`
 3. Place the created file in the Plugins sub directory and reload AHK Studio.
 
+[[Reserved Variables and Classes]]
