@@ -1,3 +1,22 @@
+###0.101.27
+Added: Suggested by hoppfrosch
+-Github Releases are automatically added to your repos
+###0.101.26
+Added:
+-Plugins will be visible to Omni-Search
+Fixed: 
+-Plugins menu will re-build after using the menu editor
+Changed: Suggested by hoppfrosch
+-Things inside of /* */ comments are not indexed (may have to have an option if it causes a slowdown for users)
+Added: Suggested by hoppfrosch
+-Menu items can now have icons
+###0.101.25
+Changed: Edited by hoppfrosch
+-Social corrections that I missed :) thanks!
+Removed:
+-Backward compatibility for toolbars created in MUCH older versions.
+Added: Suggested by hoppfrosch
+-Fold All,Unfold All,Fold Current Level,Unfold Current Level,Fold Level X,Unfold Level X
 ###0.101.24
 Changed:
 -Omni-Search: Changed the fuzzy search a bit.
