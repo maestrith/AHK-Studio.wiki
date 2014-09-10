@@ -58,9 +58,6 @@ Changed:
 ###0.101.12
 Changed:
 -Inputboxes popup in relevant to where they are needed rather than in the center of the main window
-###0.101.12
-Changed:
--Inputboxes popup in relevant to where they are needed rather than in the center of the main window
 ###0.101.11
 Added:
 -Options/Warn Overwrite On Export
