@@ -14,7 +14,7 @@ Opens up the Omni-Search window with { entered
 Removes the colored statuses from the margin
 
 ###Code Vault
-A place to store code snippets (Video Here)[https://www.youtube.com/watch?v=URk_C9fE-Ok&list=UUK-F1YEzAYtczSuMxwPaRtw]
+A place to store code snippets [Video Here](https://www.youtube.com/watch?v=URk_C9fE-Ok&list=UUK-F1YEzAYtczSuMxwPaRtw)
 
 ###Create Launcher
 Creates an exe file that you can add to your taskbars quick launch area
