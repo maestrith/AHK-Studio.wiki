@@ -9,5 +9,7 @@ Alt+F3 (by default) will select the next duplicate
 At the end of a line that has an #include you can add a space ;* and it will skip that file (Reload required)
 ![Skip file](http://i.imgur.com/Pf074V7.gif)
 I am sure that there are more and I will be adding them when I remember what they all are.  I am horrible at adding the features here but I am going to improve.
-##To remove a bookmark:
+##Adding a Bookmark
+Shift+Click in the area to the right of the line numbers and to the left of the fold indicators
+##To remove a Bookmark:
 Hold Shift+Click the bookmark
