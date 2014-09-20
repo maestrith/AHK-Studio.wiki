@@ -1,3 +1,81 @@
+###1.0.10
+Fixed:
+-;github_version was not updating properly
+-When changing the name of your repo it was not getting the current name to add to the InputBox
+Added:
+-Pre-Release and Draft options to Github Repos
+Testing:
+-Adding additional files to the repo that are not included in the program
+###1.0.9
+Added: Requested by bgm and huyaowen
+-Disable Backup: The backup directory will not be created and your old files will be deleted (not recommended)
+-Disable Autosave: It will ask you if you want to save changes made to files
+Added: Suggested by hoppfrosch
+-Back/Forward history
+Testing: Working on editing releases
+###1.0.8
+Fixed: Reported by hoppfrosch
+-When multiple includes are edited and saved, saved * notifications are removed from all multiples.
+Added: Requested by hoppfrosch
+-Version number in Help/About
+Added:
+-Menu Editor:
+-- Added hotkeys to the search field so that you can sort by them.
+-- Sort Sub-Menus
+Fixed:
+-Bookmarks were getting messed up
+Added: Suggested by hoppfrosch
+-Manage Bookmarks
+-Auto Menu for #SingleInstance was not working
+###1.0.7
+Fixed: Reported by huyaowen
+-Labels did not take into account Unicode.
+###1.0.6
+Added: Suggested by hoppfrosch
+-Entering ? into Omni-Search will show a list of all prefixes.
+-Property Search with the prefix of .
+-Clear Bookmark
+-Jump To Previous/Next Bookmark
+Fixed:
+-Right clicking on Code Explorer caused a jump to a different segment
+###1.0.5
+Fixed: Reported by oldbrother
+-Some include files were not opening and displaying.
+###1.0.4
+Added: Suggested by Don Corleon
+-Place an icon in the directory with your project and it will add it to the compiled exe
+Fixed: Reported by Don Corleon
+-Scratch Pad menu item is back
+###1.0.3
+Added: Requested by hoppfrosch
+-Cancel/Accept buttons on the hotkey entry window
+-Menu Editor: search feature
+Fixed: Requested by GeekDude and hoppfrosch
+-Sub menus inside of menus were appearing at the bottom
+###1.0.2
+Added: Suggested by hoppfrosch
+-Bookmarks
+Fixed:
+-When adding more than 1 plugin at a time it would cause it not to work.
+Fixed: Reported by GeekDude
+-Bookmarks can move
+###1.0.1
+Fixed: Reported by hoppfrosch
+-Window title not updating until you click in the edit area
+-When using the same include file in more that 1 project
+--Code Explorer was not showing the information under all of the project headings
+Fixed: Reported by GeekDude and hoppfrosch
+-When Drag/Drop files it would not display the newly dragged file as the current file.
+Added:
+-If you have included the same file in more than one project and you edit that file, it will update them both
+Fixed: Reported by KeyboardCat
+-Closing files should only close main not includes
+###1.0.0
+Initial Release:
+-Updating all of the old urls
+Fixed: Reported by hoppfrosch
+-#Include directories were showing up in the project explorer.
+-#Include (directory name) will change the base directory in studio
 ###0.101.27
 Added: Suggested by hoppfrosch
 -Github Releases are automatically added to your repos
