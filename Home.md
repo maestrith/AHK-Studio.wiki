@@ -1,5 +1,5 @@
 Welcome to the AHK-Studio wiki!
-
+The AHK version can be downloaded [Here](http://files.maestrith.com/AHK-Studio/AHK%20Studio.ahk)
 There are a few short videos [Here](https://www.youtube.com/watch?v=YCI4T09L7OI&list=PL4-3WUfg7gqFviGGDt1SPj_6v3rTCIZiR)
 * [File Menu](https://github.com/maestrith/AHK-Studio/wiki/File)
 * [Edit Menu](https://github.com/maestrith/AHK-Studio/wiki/Edit)
