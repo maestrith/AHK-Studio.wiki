@@ -13,3 +13,5 @@ I am sure that there are more and I will be adding them when I remember what the
 Shift+Click in the area to the right of the line numbers and to the left of the fold indicators
 ##To remove a Bookmark:
 Hold Shift+Click the bookmark
+##Forward and Back:
+Alt+Left and Alt+Right jump between the previous and next file.
