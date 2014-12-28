@@ -2,6 +2,8 @@ Welcome to the AHK-Studio wiki!
 
 The AHK version can be downloaded [Here](http://files.maestrith.com/AHK-Studio/AHK%20Studio.ahk)
 
+The Forums are located [Ahkscript.org](http://ahkscript.org/boards/viewtopic.php?f=6&t=300) and [Autohotkey.com](http://www.autohotkey.com/board/topic/85996-ahk-studio/)
+
 There are a few short videos [Here](https://www.youtube.com/watch?v=YCI4T09L7OI&list=PL4-3WUfg7gqFviGGDt1SPj_6v3rTCIZiR)
 * [File Menu](https://github.com/maestrith/AHK-Studio/wiki/File)
 * [Edit Menu](https://github.com/maestrith/AHK-Studio/wiki/Edit)
