@@ -104,7 +104,7 @@ Jumps to the next comma in a line
 Jumps to the previous comma in a line
 
 ###Toggle Multiple Line Comment
-Creates/Removes a multiple line comment / and /
+Creates/Removes a multiple line comment surrounding the selected text in /* and */
 
 ###Words In Document
 Displays a dropdown list of all of the text in that document
