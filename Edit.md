@@ -7,8 +7,14 @@ When you have 2 or more edit windows available it will compare them and show the
 ###Copy
 Copies the currently selected text to the clipboard.
 
+###Custom Case Settings
+Allows you to create a list CaSe replacements for the commands, variables...etc that come up when you type
+
 ###Cut
 Cuts the currently selected text to the clipboard.
+
+###Debug Settings
+Allows you to edit the max_depth and max_children settings for debugging
 
 ###Duplicate Line
 Creates a duplicate of the line that your caret is in, or if you have text selected it will duplicate that.
@@ -34,6 +40,9 @@ Opens the Omni-Search window with ^ pre-entered
 ###Menu Editor
 Allows you can re-arrange the menus and add hotkeys to any menu item
 
+###New File Template
+Gives you an edit control to add whatever you want to be pre-populated when you create a new Project
+
 ###Next Found
 Jumps to the next selected text.
 
@@ -46,6 +55,9 @@ Allows you to add your own personal variables to the program so when you type it
 ###Previous Found
 Jumps to the previous selected text.
 
+###Proxy Settings
+You can enter your proxy settings for using FTP uploading and Downloading of files for AHK Studio
+
 ###Quick Find
 Sets focus to the Quick Find edit control. This searches through the current segment using normal or Regex search.
 
@@ -54,6 +66,9 @@ Same as Ctrl+Y
 
 ###Replace Selected
 Brings up an InputBox to enter a phrase to replace all selected text.
+
+###Reset Zoom
+Resets the zoom to 0
 
 ###Restore Current File
 Brings up a dialog containing all of the backup files of the current Segment. You can browse through the list of backed up Segments and then you can restore them to a previous state.
