@@ -55,6 +55,12 @@ Executes the current Project using the U32 binaries
 ###Run As U64
 Executes the current Project using the U64 binaries
 
+###Run As V2
+Executes the current Project using the new V2 binaries.  Requires that you make a folder named V2 under the main project folder and download the latest Autohotkey.exe
+
+###Run Comment Block
+If you create a comment block with usable code and then Run Comment Block it will run what is inside that comment block
+
 ###Run Selected Text
 Executes whatever selected text that is in the current Segment.
 
