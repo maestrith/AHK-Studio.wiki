@@ -12,7 +12,16 @@ When scrolling down a large document the caret will stay centered vertically
 
 ###Check For Edited Files On Focus
 If a file is edited while you are away from AHK Studio and focus is set back to it, it will popup with a dialog asking if you want to update your code to the new contents.
-	
+
+###Disable AutoSave
+Stops AHK Studio from Auto Saving files on exit
+
+###Disable Backup
+Stops AHK Studio from creating backups of your changed files
+
+###Disable Variable List
+Stops AHK Studio from adding variables created with := to your popup list
+
 ###Enable Close On Save
 When you save a program and it is still running it will kill the process.
 
