@@ -1,11 +1,14 @@
-###Add Space After Commas
-Adds spaces after commas in selected text
-
-###Add Space Before And After Commas
-Adds spaces before and after commas in selected text
-
-###Add Space Before Commas
-Adds spaces before commas in selected text
+###Add Button
+Opens a dialog to add buttons to your Toolbars
+#Bookmarks
+###Add Bookmark
+Add a bookmark
+###Delete Bookmark
+Delete a bookmark
+###Jump to Next/Previous Bookmark
+Jumps to either the next or previous bookmark
+###Manage Bookmark
+Opens a dialog so you can manage your bookmarks
 
 ###Class Search
 Opens up the Omni-Search window with { entered
@@ -93,6 +96,16 @@ This will show all Scintilla codes that are in the current line
 
 ###Sort Selected
 Dialog that you can use to sort out selected text by delimeter. You can then click Replace Selected and it will replace it
+
+## Spacing
+###Add Space After Commas
+Adds spaces after commas in selected text
+
+###Add Space Before And After Commas
+Adds spaces before and after commas in selected text
+
+###Add Space Before Commas
+Adds spaces before commas in selected text
 
 ###Split Code
 Dialog that will do its best to split your current document into functions and classes (not perfect)
