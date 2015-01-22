@@ -25,6 +25,9 @@ Shows a dialog to add replacement text to. Eg. (g,Gui) would replace lower case 
 ###Find
 Searches through all of the Segments under the current Project for specified text and displays the results. Select the result you wish to jump to and press enter.
 
+###Find Replace
+Searches for a search string and allows you to replace it with another string
+
 ###Fix Indent
 This option is mainly used for those who decide to turn off Auto Fix Indentation. It indents your code by Blocks (code between { and })
 
