@@ -42,6 +42,8 @@ Opens up the Omni-Search window with & entered
 
 ###Insert Code Vault Text
 This will display items in your code vault and will bring up a list that you can choose from. It will insert that code into your script
+###Jump To Class/First Available/Function/Label/Method
+Wherever your cursor it within a word you can jump to depending on which menu item you choose the First Available Class, Function, Label, or Method, or the CFLM if you choose that menu item
 
 ###Menu Search
 Opens up the Omni-Search window with @ entered
