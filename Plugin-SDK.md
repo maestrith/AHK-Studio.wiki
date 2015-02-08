@@ -1,4 +1,4 @@
-##AHK Studio version 0.101.25+ will have support for Plugins.
+##AHK Studio version 1.0.43+ will have support for Plugins.
 
 [A plugin for using ahk.us.to](http://files.maestrith.com/AHK-Studio/Plugins/Geekdude%20Paste.ahk)
 
