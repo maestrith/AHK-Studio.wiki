@@ -42,6 +42,8 @@ Added:
 Fixed:
 * Omni-Search: Properties were not coming up.
 * Omni-Search: Improved speed
+
+
 ###1.0.39
 Sped up the opening process.
 
