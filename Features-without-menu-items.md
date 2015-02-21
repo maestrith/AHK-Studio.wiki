@@ -15,3 +15,5 @@ Shift+Click in the area to the right of the line numbers and to the left of the 
 Hold Shift+Click the bookmark
 ##Forward and Back:
 Alt+Left and Alt+Right jump between the previous and next file.
+##End Of Line
+Esc & Space and Esc & , will jump to the end of the line and put in a space or ,
