@@ -1,5 +1,5 @@
-###Auto Advance Quote
-If your caret is to the left of a quotation mark "|" it will advance it to the end.
+###Auto Advance
+If your caret is to the left of a quotation mark "|" it will advance it to the end.  This also works with {} () <> [] by default.  Whatever is in the Auto Add dialog will work.  so pressing {} will put your cursor {}| <---Here rather than putting an extra {}} at the end
 	
 ###Auto Set Area On Quick Find
 When using the Quick Find hotkey or Edit/Quick Find it will automatically set the selection to search in if you have text selected
