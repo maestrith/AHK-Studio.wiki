@@ -22,6 +22,9 @@ Stops AHK Studio from creating backups of your changed files
 ###Disable Variable List
 Stops AHK Studio from adding variables created with := to your popup list
 
+###Edit Comment Insert
+Change the comment character from ; to whatever you like (eg. ;~)
+
 ###Enable Close On Save
 When you save a program and it is still running it will kill the process.
 
