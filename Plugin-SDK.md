@@ -14,7 +14,7 @@ For the rest of the documentation any mention to the object will be called 'Stud
 ##Structure for your plugin:
 
 ###Auto Close When Studio Closes
-'Studio.AutoClose(A_ScriptHwnd)'
+`Studio.AutoClose(A_ScriptHwnd)`
 ###Menu Items
 Menus are added using comments.
 
