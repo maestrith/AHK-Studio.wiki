@@ -109,3 +109,8 @@ I have a few basic controls that make it a bit easier to get information from th
      line:=sc.getline(20) ;This will get the 21st line (everything is 0 based so the first line is actually 0 not 1)
 
 That is it for the basics.  If you want to do anything more advanced please see [My Plugins](http://files.maestrith.com/AHK-Studio/Plugins) for a few more examples.
+
+###Running Labels
+
+Studio.SetTimer("Label_Name",Period)
+The period will be converted to a negative number so that it is only run once.
