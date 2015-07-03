@@ -17,3 +17,5 @@ Hold Shift+Click the bookmark
 Alt+Left and Alt+Right jump between the previous and next file.
 ##End Of Line
 Esc & Space and Esc & , will jump to the end of the line and put in a space or ,
+##Copy
+If you have text selected it will copy that text, but if you do not it will copy the entire line that the caret is in
