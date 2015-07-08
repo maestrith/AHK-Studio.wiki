@@ -114,3 +114,8 @@ That is it for the basics.  If you want to do anything more advanced please see 
 
 Studio.SetTimer("Label_Name",Period)
 The period will be converted to a negative number so that it is only run once.
+
+###Disable/Enable the main Scintilla window
+Studio.EnableSC([0:1])
+	0= Disables redraw for the Scintilla Control
+	1= Enables redraw for the Scintilla Control
