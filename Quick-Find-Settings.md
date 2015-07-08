@@ -1,5 +1,3 @@
-#Quick Find Settings
-
 ##Case Sensitive
 Makes the search Case Sensitive
 
