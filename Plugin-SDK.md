@@ -117,5 +117,6 @@ The period will be converted to a negative number so that it is only run once.
 
 ###Disable/Enable the main Scintilla window
 Studio.EnableSC([0:1])
-	0= Disables redraw for the Scintilla Control
-	1= Enables redraw for the Scintilla Control
+
+0= Disables redraw for the Scintilla Control
+1= Enables redraw for the Scintilla Control
