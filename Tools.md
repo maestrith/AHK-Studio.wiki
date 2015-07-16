@@ -1,3 +1,6 @@
+##Download Plugins
+This will download plugins
+
 ##Github Repository
 Opens a dialog to upload your script to Github
 
