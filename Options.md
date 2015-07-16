@@ -13,6 +13,9 @@ When entering a , it will automatically add a space after it
 ##Autocomplete Enter Newline
 When enabled and you press enter rather than tab to auto complete an item it will add a newline
 
+##Build Comment
+When creating comments this option will build another ; on top of any that are already there
+
 ##Center Caret
 When scrolling down a large document the caret will stay centered vertically
 
