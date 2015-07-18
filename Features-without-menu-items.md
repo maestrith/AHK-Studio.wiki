@@ -1,5 +1,7 @@
 AHK Studio has some features that are not part of menu items.
-
+## Adding Extra Indents
+You can use ;{ and ;} in a line by themselves to add extra indents when using Auto Indent/Full Auto
+depending on how many ;{{ or ;}} will adjust the indent
 ## Selecting Multiple Duplicates:
 Pressing Ctrl+Shift+LButton will select duplicates
 Ctrl+A will select all duplicates
