@@ -7,6 +7,9 @@ Goes out to the web and downloads the latest version information and displays it
 ##Close
 Closes the current Project.  This will also close the parent project if you are currently in a Segment.
 
+##Close All
+Closes all of the open projects
+
 ##Compile
 Compiles the current project and places the exe file in the project directory. If the file upx.exe is in the AHK Studio directory it will also compress it.
 
