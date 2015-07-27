@@ -52,6 +52,9 @@ Opens the Omni-Search window with ^ pre-entered
 ##Manage Toolbars
 Opens a dialog to manage the toolbars
 
+##Margin Left
+Adds a margin to the left of the text
+
 ##Menu Editor
 Allows you can re-arrange the menus and add hotkeys to any menu item
 
@@ -105,3 +108,4 @@ Reverts to a previous point in the document history
 
 ##Widths
 Dialog to resize the Project Explorer and Code Explorer
+
