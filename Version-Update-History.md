@@ -1,184 +1,365 @@
 ###1.1.19
+
 Changed:
+
 -Plugins for the new version of Studio are filtered out
+
 ###1.1.15
+
 Changed:
+
 -Lines beginning with ;{ or ;
+
 ###1.1.14
+
 Added:
+
 -Tools/Download Plugins:
+
 -Right Click Menu for Scintilla controls
+
 -Create Github Repositories as a single file rather than split into many files
+
 Fixed: Reported by zotune
+
 -Trying to add notes when there are no projects open caused an error
+
 -Auto-Complete not working on first load
+
 -Find: Focus would be lost when trying to find something that was in a different Segment
+
 -Cursor Jumping...I hope
+
 Added: Suggested by bgmCoder
+
 -Options/Build Comment: Rather than switch between commented and un-commented it will add an extra ; to the line
+
 Changed:
+
 -Docked the debug output to the window
+
 -Gave .ahk files priority in the Omni-Search
+
 -Sped up the OutputDebug to where it can get messages much faster
+
 -Debugging is disconnected on exit
+
 Fixed: Reported by Run1e (hopefully)
+
 -Studio hanging on save randomly
+
 Fixed: Reported by bgmCoder
+
 -Files with odd extensions were not working properly when using %a_scriptdir%
+
 Fixed: Reported by Mutsumi (fixed the fix)
+
 -NumpadEnter not working properly
+
 -Continuation line issues
+
 -;comments on the first part of the line
+
 -Scrollbar width for wide lines
+
 Added: Suggested by zotune
+
 -If you have on Full Auto and add a { at the first position of the line that already has text it will add {`n(linetext)`n
+
 ###1.1.13
+
 Changed:
+
 -Add Bookmark: Removed the line number and changed it so that if it is on a line by itself it does not add the extra space
+
 Fixed: Reported by samardac (and I am sure others)
+
 -Back/Forward: Keeps proper history
+
 Changed: Suggested by samardac
+
 -Find is not modal
+
 -If you have the Find or Find Replace window open and you copy text to the clipboard it will automatically add that text to the find field
+
 -Sort Find By Segment: shows relative path rather than the long full path
+
 Fixed:
+
 -New Segment: Causing a .ahk file to be created if you cancel the file creation
+
 -Small history bug when using Create Segment From Selected
+
 ###1.1.12
+
 Changed:
+
 -Split Code:
+
 --Re-Sizable and will remember last position
+
 --Shift-Select will show the proper selection
+
 -Icon Browser: Now re-arranges on resize
+
 Added: Requested by samardac
+
 -Options/Full Tree: Displays the full tree in the Project Explorer
+
 Added:
+
 -Notes: For keeping track of ideas for your scripts
+
 -Themes: Multiple Indicator Color
+
 -Edit/Manage Toolbars: For managing toolbars
+
 Fixed: Reported by zotune
+
 -When using Find things were not always selecting
+
 Fixed: Reported by bgmCoder
+
 -Multiple Scintilla Windows: Causing issues
+
 -Edit/Cut: not updating the state of the current file
+
 Fixed:
+
 -When you open Studio it will not show the main project then jump to the last file you were editing.
+
 -Jump To Previous/Next Bookmark
+
 Fixed: Reported by samardac
+
 -Function definitions that have comments before the { were not getting picked up
+
 ###1.1.11
+
 Added: Suggested by bgmCoder
+
 -Right Click Project Explorer/Show-Hide Icons
+
 -Special Menu/Select Current Word: Selects the current word
+
 -Icon Browser: It will remember the last icon file you used
+
 --Description of what icon you are editing
+
 --Cancel button
+
 -Jumping to a bookmark selects the line that it is in and centers it
+
 --Clicking on an item in the Code Explorer that was already selected would not find that item again
+
 -Add Bookmark: Now is auto-named and selected so you can change it without having the inputbox
+
 -Project Explorer: Editable Icons
+
 Changed: Suggested by bgmCoder
+
 -Variable Browser: It is resizable
+
 --Old variables are cleared when refreshing
+
 -Icon browser contains all icons in 1 window now
+
 --Also requested to have the icons closer together (may cause issues)
+
 Added:
+
 -When creating a Github Repository
+
 --You can add your own url
+
 --You can add a custom description
+
 -Edit/Add Toolbar: Adds a toolbar
+
 Fixed: Reported by bgmCoder
+
 -Mouse was releasing when dragging items over the statusbar icon
+
 -Selecting when the window didn't have focus was causing an issue
+
 Fixed: Reported by zotune
+
 -Edit/Restore Current File: Causing extra lines in code
+
 -Ctrl+V: In the Quick Find bar it was causing all sorts of trouble
+
 Added: Requested by zotune
+
 -Find Replace: Can now search and replace in selected
+
 ###1.1.10
+
 Added: Suggested by zotune
+
 -Even if you do not have {}
+
 ###1.1.9
+
 Changed: Suggested by Run1e
+
 -Quick Find: Centers the found text
+
 -Find: Also centers
+
 Changed: With input from bgmCoder
+
 -Project Explorer: no more .. folders
+
 -Options/Disable Auto Complete While Tips Are Visible
+
 Fixed: Reported by Run1e
+
 -Saveing sometimes takes a while
+
 Fixed:
+
 -Quick Find: Was jumping to the bottom most found first
+
 --Center the currently found item
+
 Changed: Github Repo Creator:
+
 -Files that are created outside the main directory are now properly added to the repo
+
 -The script is also changed to reflect the change so that when the user downloads the zip from github it will run
+
 Added: Suggested by hoppfrosch
+
 ###1.1.8
+
 Changed: Programmed by number1nub
+
 -Exit save message issues
+
 -Widths window comes up in the middle of the screen
+
 Fixed: Reported by A LOT of people
+
 -Left clicking on a toolbar was causing multiple clicks
+
 Added: Suggested by number1nub
+
 -Options/Hide File Extensions:
+
 Changed:
+
 -The width of the Widths window is now much wider to make adjusting the widths a bit easier
+
 Added: Suggested by zotune
+
 -Themeable Project/Code Explorer
+
 Added:
+
 -Change the font for the StatusBar
+
 Fixed: Reported by BGM
+
 -When you change toolbar items they would not stay changed.
+
 -Check For Update: Selection issue
+
 -Full document selection at times.
+
 ###1.1.7
+
 Changed: Suggested by zotune
+
 -Word Wrap Continuation Lines are indented
+
 -Other stuff I did wrong
+
 Changed:
+
 -goto and gosub will only bring up labels in the current document
+
 Fixed:
+
 -When you have disable line status on and create a block comment
+
 ###1.1.6
+
 Changed: Reported by Chunjee
+
 -When trying to edit a file that had an error MsgBox open it would not save.
+
 Changed: Reported by Run1e
+
 -Ctrl+Shift+Delete: will remove extra spaces before the { and after the
+
 ###1.1.5
+
 Fixed: Reported by number1nub
+
 -Remove (Version=) was not working for ;auto_version
+
 -Replace was not catching $
+
 ###1.1.4
+
 Added: Suggested by bgmCoder
+
 -Menu items for New Scintilla Window and Remove Scintilla Window
+
 Removed:
+
 -Right Click Menu/Folder: More trouble than benefit.  Please use File/Open
+
 Fixed: Reported by number1nub
+
 -Auto versioning was not working properly
+
 -Find Replace: All was messed up
+
 -Files put into a lib directory get included with #Include <filename>
+
 -Try with inline options was causing an indent error
+
 Fixed:
+
 -Jump To First Available: Was not going to the right place
+
 -Instances were not bringing up the proper arguments for methods
+
 Changed: Suggested by number1nub and Run1e
+
 -If I happen to mess up the version number it won't mess up the code
+
 Added:
+
 -Github: Can delete your Repository
+
 Fixed: Reported by Run1e
+
 -If you tried to update the changelog more than once without first closing the window it would not update
+
 ###1.1.2
+
 Fixed: Reported by Bkid
+
 -Scratch Pad resizing was really laggy
+
 Changed: Suggested by Run1e
+
 -Adding a \" while a line is missing an end \" will only add 1
+
 ###1.1.1
+
 Fixed:
+
 -Functions that start at the beginning of a file were not being found properly.
+
 ###1.1.0
+
 Added: Suggested by CarlD
+
 -Edit/Theme: Option for Caret Width
+
 ###1.0.98
 
 Changed:
