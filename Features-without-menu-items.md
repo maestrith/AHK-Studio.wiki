@@ -14,12 +14,6 @@ At the end of a line that has an #include you can add a space ;* and it will ski
 ![Skip file](http://i.imgur.com/Pf074V7.gif)
 I am sure that there are more and I will be adding them when I remember what they all are.  I am horrible at adding the features here but I am going to improve.
 ##Adding a Bookmark
-Shift+Click in the area to the right of the line numbers and to the left of the fold indicators
+Shift+Click in the area to the right of the line numbers and to the left of the fold indicators (Requiring shift can be disabled using Options/Formatting Options/Shift Breakpoint)
 ##To remove a Bookmark:
-Hold Shift+Click the bookmark
-##Forward and Back:
-Alt+Left and Alt+Right jump between the previous and next file.
-##End Of Line
-Esc & Space and Esc & , will jump to the end of the line and put in a space or ,
-##Copy
-If you have text selected it will copy that text, but if you do not it will copy the entire line that the caret is in
+Shift+Click in the area to the right of the line numbers and to the left of the fold indicators
