@@ -1,6 +1,6 @@
 Welcome to the AHK-Studio wiki!
 
-The AHK version can be downloaded [Here](http://files.maestrith.com/AHK-Studio/AHK%20Studio.ahk)
+The AHK version can be downloaded [Here](https://raw.githubusercontent.com/maestrith/AHK-Studio/master/AHK-Studio.ahk)
 
 The Forums are located [Ahkscript.org](http://ahkscript.org/boards/viewtopic.php?f=6&t=300) and [Autohotkey.com](http://www.autohotkey.com/board/topic/85996-ahk-studio/)
 
