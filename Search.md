@@ -7,7 +7,7 @@ Opens up the Omni-Search window with {.
 ###File Search
 Opens up the Omni-Search window with ^.
 ###Find
-Searches through all of the Segments under the current Project for specified text and displays the results. Select the result you wish to jump to and press enter.
+Searches through all of the Includes under the current Project for specified text and displays the results. Select the result you wish to jump to and press enter.
 ###Find Replace
 Searches for a search string and allows you to replace it with another string.
 ###Function Search
@@ -34,9 +34,7 @@ If your caret is near a Brace (Either {} or also () <> []) it will place your ca
 ###Jump To Method
 Wherever your caret it within a word you can jump to the Method associated with that text.
 ###Jump to Project
-Opens the Omni-Search window with ^. (Same as Jump To Segment)
-###Jump to Segment
-Opens the Omni-Search window with ^.
+Opens the Omni-Search window with ^. (Same as Jump To Include)
 ###Menu Search
 Opens up the Omni-Search window with @.
 ###Method Search
@@ -51,7 +49,7 @@ Jumps to the previous selected text.
 ###Property Search
 Opens the Omni-Search window with .
 ###Quick Find
-Sets focus to the Quick Find edit control. This searches through the current Segment (Include) using normal or Regex search. Use the CheckBoxes next to it to change the behavior.
+Sets focus to the Quick Find edit control. This searches through the current Include (Include) using normal or Regex search. Use the CheckBoxes next to it to change the behavior.
 ###Scintilla Control
 Shows a list of all of the Scintilla Controls and you can choose which one to focus.
 ###Search Label
