@@ -8,8 +8,8 @@ Adds spaces before and after commas in selected text.
 Adds spaces before commas in selected text.
 ###Copy
 Copies the currently selected text to the clipboard. (Ctrl+C)
-###Create Segment From Selection
-Adds a new segment to your project using the currently selected text.
+###Create Include From Selection
+Adds a new Include to your project using the currently selected text.
 ###Cut
 Cuts the currently selected text to the clipboard. (Ctrl+X)
 ###Decrement
@@ -35,10 +35,10 @@ Allows you to choose what fold level to fold.  Each indentation is a fold level.
 Increments an integer where your Caret is located.
 ###Insert Current Time
 Inserts the current time in YYYYMMDDHH24MISS format.
-###New Segment From Current Word
-Creates a new Segment (Include) using the current word where your Caret is located.  It will also create a function with the same name.
+###New Include From Current Word
+Creates a new Include (Include) using the current word where your Caret is located.  It will also create a function with the same name.
 ###Paste
-Pastes the contents of your clipboard into the current Segment or Project at the caret position. (Ctrl+V)
+Pastes the contents of your clipboard into the current Include or Project at the caret position. (Ctrl+V)
 ###Redo
 Redoes steps that you have Undone. (Same as Ctrl+Y)
 ###Remove Spaces From Around Commas
