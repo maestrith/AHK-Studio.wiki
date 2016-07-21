@@ -1,7 +1,7 @@
 ###Back
-Jumps to the previous Segment that you were editing.
+Jumps to the previous Include that you were editing.
 ###Forward
-Jumps to the next Segment that was saved from the Back command.
+Jumps to the next Include that was saved from the Back command.
 ###Highlight to Matching Brace
 When next to a brace it will highlight all text up until the matching brace.
 ###Next File
