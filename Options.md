@@ -92,7 +92,7 @@ Hides the Vertical Scrollbars on all of your Scintilla controls.
 ###Highlight Current Area
 Can be buggy! Highlights the current indentation.
 ###Includes In Place
-Option: When you create an include using Create Segment From Selection this will add the #Include line where the text was rather than in the main Project file.
+Option: When you create an include using Create Include From Selection this will add the #Include line where the text was rather than in the main Project file.
 ###Manual Continuation Line
 Allows you to indent lines that start with (. , and or) however you like.
 ###Margin Left
