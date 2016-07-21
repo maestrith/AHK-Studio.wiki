@@ -74,7 +74,7 @@ Allows you to add your own personal variables to the program so when you type it
 ##Plugins
 ###Post All In One Gist
 Currently Unavailable.
-###Post Multiple Segment Gist
+###Post Multiple Include Gist
 Currently Unavailable.
 ###Project Specific AutoComplete
 Nearly identical to Personal Variable List but this allows you to have words in the Auto Complete that are specific to that Project.
@@ -83,7 +83,7 @@ Removes lines that are blank (`n`n)
 ###Remove Comments
 Removes all text between /* */ and all ; comments
 ###Restore Current File
-Brings up a dialog containing all of the backup files of the current Segment. You can browse through the list of backed up Segments and then you can restore them to a previous state.
+Brings up a dialog containing all of the backup files of the current Include. You can browse through the list of backed up Includes and then you can restore them to a previous state.
 ###Run
 Executes the current Project.
 ##Run As
@@ -95,12 +95,12 @@ Executes the current Project using the U32 binaries.
 Executes the current Project using the U64 binaries.
 ###Run Comment Block
 If you create a comment block with usable code and then Run Comment Block it will run what is inside that comment block.
-###Run Current Segment
-Will dynamically run the current segment
+###Run Current Include
+Will dynamically run the current Include
 ###Run Program
 Debugging: After you Debug the current script you use this to run the code.
 ###Run Selected Text
-Executes whatever selected text that is in the current Segment.
+Executes whatever selected text that is in the current Include.
 ###Scratch Pad
 A small Scintilla window that allows you to test some code
 ###Settings
