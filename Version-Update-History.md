@@ -1,16 +1,16 @@
-###1.1.19
+### 1.1.19
 
 Changed:
 
 -Plugins for the new version of Studio are filtered out
 
-###1.1.15
+### 1.1.15
 
 Changed:
 
 -Lines beginning with ;{ or ;
 
-###1.1.14
+### 1.1.14
 
 Added:
 
@@ -66,7 +66,7 @@ Added: Suggested by zotune
 
 -If you have on Full Auto and add a { at the first position of the line that already has text it will add {`n(linetext)`n
 
-###1.1.13
+### 1.1.13
 
 Changed:
 
@@ -90,7 +90,7 @@ Fixed:
 
 -Small history bug when using Create Segment From Selected
 
-###1.1.12
+### 1.1.12
 
 Changed:
 
@@ -134,7 +134,7 @@ Fixed: Reported by samardac
 
 -Function definitions that have comments before the { were not getting picked up
 
-###1.1.11
+### 1.1.11
 
 Added: Suggested by bgmCoder
 
@@ -192,13 +192,13 @@ Added: Requested by zotune
 
 -Find Replace: Can now search and replace in selected
 
-###1.1.10
+### 1.1.10
 
 Added: Suggested by zotune
 
 -Even if you do not have {}
 
-###1.1.9
+### 1.1.9
 
 Changed: Suggested by Run1e
 
@@ -230,7 +230,7 @@ Changed: Github Repo Creator:
 
 Added: Suggested by hoppfrosch
 
-###1.1.8
+### 1.1.8
 
 Changed: Programmed by number1nub
 
@@ -266,7 +266,7 @@ Fixed: Reported by BGM
 
 -Full document selection at times.
 
-###1.1.7
+### 1.1.7
 
 Changed: Suggested by zotune
 
@@ -282,7 +282,7 @@ Fixed:
 
 -When you have disable line status on and create a block comment
 
-###1.1.6
+### 1.1.6
 
 Changed: Reported by Chunjee
 
@@ -292,7 +292,7 @@ Changed: Reported by Run1e
 
 -Ctrl+Shift+Delete: will remove extra spaces before the { and after the
 
-###1.1.5
+### 1.1.5
 
 Fixed: Reported by number1nub
 
@@ -300,7 +300,7 @@ Fixed: Reported by number1nub
 
 -Replace was not catching $
 
-###1.1.4
+### 1.1.4
 
 Added: Suggested by bgmCoder
 
@@ -338,7 +338,7 @@ Fixed: Reported by Run1e
 
 -If you tried to update the changelog more than once without first closing the window it would not update
 
-###1.1.2
+### 1.1.2
 
 Fixed: Reported by Bkid
 
@@ -348,19 +348,19 @@ Changed: Suggested by Run1e
 
 -Adding a \" while a line is missing an end \" will only add 1
 
-###1.1.1
+### 1.1.1
 
 Fixed:
 
 -Functions that start at the beginning of a file were not being found properly.
 
-###1.1.0
+### 1.1.0
 
 Added: Suggested by CarlD
 
 -Edit/Theme: Option for Caret Width
 
-###1.0.98
+### 1.0.98
 
 Changed:
 
@@ -370,7 +370,7 @@ Changed: Reported by Run1e
 
 -;comment lines and blank lines are ignored by the indent code.
 
-###1.0.97
+### 1.0.97
 
 Fixed: Reported by GeekDude
 
@@ -388,7 +388,7 @@ Fixed: Reported by Run1e
 
 -There is only 1 p in copied.
 
-###1.0.95
+### 1.0.95
 
 Fixed: Reported by samardac
 
@@ -400,7 +400,7 @@ Fixed:
 
 -Closing files would not remove them from the Omni-Search/Code Explorer
 
-###1.0.94
+### 1.0.94
 
 Added: Programmed by Run1e slightly changed by me
 
@@ -418,13 +418,13 @@ Changed: Suggested by GeekDude
 
 -Auto Indent/Full Auto: Hopefully fixed for the last time.
 
-###1.0.93
+### 1.0.93
 
 Fixed: Reported by KevShaw
 
 -Code Vault was not reloading utf characters.
 
-###1.0.92
+### 1.0.92
 
 Fixed: Reported by Run1e
 
@@ -436,19 +436,19 @@ Changed:
 
 -Added SetBatchLines,-1 let me know if this is having a negative effect.
 
-###1.0.91
+### 1.0.91
 
 Fixed: Repored by Run1e
 
 -When adding */ on a line after an else/if/or any other indent line, it would indent the */ 1 too far
 
-###1.0.90
+### 1.0.90
 
 Changed: Programmed by number1nub
 
 -When refreshing plugins it will retain the hotkeys for items you have already set hotkeys for.
 
-###1.0.89
+### 1.0.89
 
 Fixed: Reported by Run1e
 
@@ -466,7 +466,7 @@ Added: Suggested by Run1e
 
 --Main Project: Close Project
 
-###1.0.88
+### 1.0.88
 
 Fixed: Reported by Run1e
 
@@ -476,7 +476,7 @@ Changed:
 
 -Segment Open notification has been moved to the title rather than a tooltip
 
-###1.0.87
+### 1.0.87
 
 Added: Requested by Run1e
 
@@ -484,7 +484,7 @@ Added: Requested by Run1e
 
 -If you hit escape when a tip is up it will hide it until you go to another line
 
-###1.0.86
+### 1.0.86
 
 Changed:
 
@@ -494,7 +494,7 @@ Fixed:
 
 -Instance tips working again.
 
-###1.0.85
+### 1.0.85
 
 Changed/Fixed: Suggested/Reported by Run1e
 
@@ -502,7 +502,7 @@ Changed/Fixed: Suggested/Reported by Run1e
 
 -Fixed the null results
 
-###1.0.84
+### 1.0.84
 
 Changed:
 
@@ -512,7 +512,7 @@ Fixed: Reported by number1nub
 
 -Split Code was not functioning properly
 
-###1.0.83
+### 1.0.83
 
 Fixed:
 
@@ -528,7 +528,7 @@ Fixed: Reported by Run1e
 
 -Split Code
 
-###1.0.82
+### 1.0.82
 
 Fixed: Reported/Code Help from number1nub
 
@@ -542,13 +542,13 @@ Added: Suggested by Run1e
 
 -Pressing enter when your caret is {|} with full auto on does what +Enter does
 
-###1.0.81
+### 1.0.81
 
 Fixed: Reported by Run1e and number1nub
 
 -Menus were really messed up :(
 
-###1.0.80
+### 1.0.80
 
 Changed/Fixed: Reported by Run1e
 
@@ -558,7 +558,7 @@ Changed/Fixed: Reported by Run1e
 
 -If only 1 FTP Server exists, it will be default
 
-###1.0.79
+### 1.0.79
 
 Added: Coded by number1nub
 
@@ -572,7 +572,7 @@ Changed:
 
 -Export will have the last exported filename already in the dialog so that you can just hit enter if you want it to goto the same file
 
-###1.0.78
+### 1.0.78
 
 Changed:
 
@@ -586,7 +586,7 @@ Added: Suggested by Run1e
 
 -Using ( when an autocomplete is open was causing issues when trying to add a call to a function.
 
-###1.0.77
+### 1.0.77
 
 Added: Suggested by Run1e
 
@@ -596,7 +596,7 @@ Added:
 
 -AutoClose for plugins
 
-###1.0.76
+### 1.0.76
 
 Changed:
 
@@ -606,7 +606,7 @@ Changed:
 
 -Completely re-wrote the IntelliSense backend and added the SciLexer definitions.
 
-###1.0.75
+### 1.0.75
 
 Fixed: by number1nub
 
@@ -620,19 +620,19 @@ Added:
 
 -Options/Manual Continuation Line: This option allows lines that start with , . AND OR && || to be indented however you like.
 
-###1.0.74
+### 1.0.74
 
 Added: Suggested by Run1e
 
 -Lines that start with a (, . && || AND OR) are not effected by Full Auto indent
 
-###1.0.73
+### 1.0.73
 
 Changed:
 
 -Quick Find: now works better with regex and ()
 
-###1.0.72
+### 1.0.72
 
 Major performance improvements!
 
@@ -642,7 +642,7 @@ Changed/Fixed: Suggested by Run1e
 
 -Special Menu/Index Current File: was creating new blank files
 
-###1.0.71
+### 1.0.71
 
 Changed:
 
@@ -652,7 +652,7 @@ Added:
 
 -Options/Disable Auto Delete
 
-###1.0.70
+### 1.0.70
 
 Changed:
 
@@ -664,7 +664,7 @@ Added: Suggested by Run1e
 
 -backspace when in "|" deletes both "" around it
 
-###1.0.69
+### 1.0.69
 
 Changed: Thanks to scripting help from number1nub
 
@@ -672,7 +672,7 @@ Changed: Thanks to scripting help from number1nub
 
 -Studio will only ask once for replacements rather than several times.
 
-###1.0.68
+### 1.0.68
 
 Fixed: Reported by fischgeek
 
@@ -696,7 +696,7 @@ Changed: Reported by number1nub
 
 -New commands.xml
 
-###1.0.67
+### 1.0.67
 
 Changed:
 
@@ -706,7 +706,7 @@ Fixed: Reported by toralf
 
 -A few syntax errors.
 
-###1.0.66
+### 1.0.66
 
 Fixed:
 
@@ -716,7 +716,7 @@ Added:
 
 -Special Menu/Index Current File: If you add functions, classes, etc to the current file and you wish to use the auto complete with it you need to index the file first.  This is normally done by opening the Omni-Search box but if you want to update without that, use this.
 
-###1.0.65
+### 1.0.65
 
 Added:
 
@@ -724,7 +724,7 @@ Added:
 
 -Special Menu/Show Functions
 
-###1.0.64
+### 1.0.64
 
 Fixed: Reported by number1nub
 
@@ -736,7 +736,7 @@ Fixed: Reported by number1nub
 
 -Edit Comment Insert replace spaces with %a_space%
 
-###1.0.63
+### 1.0.63
 
 Added: Suggested by fischgeek
 
@@ -754,7 +754,7 @@ NOTICE! Will download a new SciLexer.dll
 
 -Variables inside of %% will retain the color that is associated with the word
 
-###1.0.62
+### 1.0.62
 
 Re-Initialization of the repo
 
@@ -762,7 +762,7 @@ Fixed: Reported by number1nub
 
 -I forgot to remove a debugging message
 
-###1.0.61
+### 1.0.61
 
 Re-Upload
 
@@ -770,7 +770,7 @@ Fixed:
 
 -Github information
 
-###1.0.60
+### 1.0.60
 
 Added: Requested by number1nub
 
@@ -780,7 +780,7 @@ Added: Requested by number1nub
 
 -Plugins are checked on load and removed
 
-###1.0.59
+### 1.0.59
 
 Changed: Requested by number1nub
 
@@ -796,7 +796,7 @@ Added: Requested by number1nub
 
 -Options/Disable Include Dialog
 
-###1.0.58
+### 1.0.58
 
 Changed: Reported by capeably
 
@@ -804,19 +804,19 @@ Changed: Reported by capeably
 
 -Right Click to close file was closing the wrong file
 
-###1.0.57
+### 1.0.57
 
 Fixed: Reported by haichen
 
 -UTF characters were getting replaced.
 
-###1.0.56
+### 1.0.56
 
 Changed: Reported by GeekDude
 
 -Setting Studio as the default editor no longer requires it to be ran as Administrator
 
-###1.0.55
+### 1.0.55
 
 Updating the backend
 
@@ -824,21 +824,21 @@ Added:
 
 -Full Auto/Toggle Multiple Line Comment: Moves to the beginning of the new area
 
-###1.0.54
+### 1.0.54
 
-###1.1.20.00
+### 1.1.20.00
 
 Added:
 
 -Check for AHK Version number
 
-###1.0.53
+### 1.0.53
 
 Changed: Reported by capeably
 
 -Bookmarks work differently.
 
-###1.0.52
+### 1.0.52
 
 Added: Suggested by capeably
 
@@ -858,7 +858,7 @@ Added:
 
 -Jump To: now sorts out g and v for first letters to jump to things
 
-###1.0.51
+### 1.0.51
 
 -Escape & Space and Escape & ,: moves to the end of the line and adds eaither a space or comma
 
@@ -866,7 +866,7 @@ Changed:
 
 -Omni-Search gives the current project and all the includes the higher search priority
 
-###1.0.50
+### 1.0.50
 
 Added: Suggested by lekc
 
@@ -876,7 +876,7 @@ Added: Suggested by capeably
 
 -No filenames or folders can contain '
 
-###1.0.49
+### 1.0.49
 
 Fixed:
 
@@ -886,7 +886,7 @@ Fixed: Reported by capeably
 
 -#Include lines with , in them would cause the files not to index
 
-###1.0.48
+### 1.0.48
 
 Fixed: Reported by samardac
 
@@ -898,13 +898,13 @@ Fixed:
 
 -Closing files would not remove them from the Omni-Search/Code Explorer
 
-###1.0.47
+### 1.0.47
 
 Fixed:
 
 -Files not displaying when opening them. you had to click on the file to display it.
 
-###1.0.46
+### 1.0.46
 
 Added:
 
@@ -912,7 +912,7 @@ Added:
 
 -Special Menu/Add Selected To Personal Variable List: Adds the first selected word to your personal variable list.
 
-###1.0.45
+### 1.0.45
 
 Fixed: Reported by samardac
 
@@ -932,7 +932,7 @@ Added: Requested by GeekDude
 
 -Using the New File Template for new files if you do not create your own.
 
-###1.0.44
+### 1.0.44
 
 Added:
 
@@ -952,7 +952,7 @@ Added: Suggested by GeekDude
 
 
 
-###1.0.43
+### 1.0.43
 
 Re-wrote:
 
@@ -966,7 +966,7 @@ Added: Suggested by samardac
 
 * If you copy text while Edit/Find Replace is open it will add that text to the field that had focus
 
-###1.0.42
+### 1.0.42
 
 Fixed: Reported by number1nub
 
@@ -996,7 +996,7 @@ Fixed:
 
 * Methods and Properties being put under the wrong class
 
-###1.0.41
+### 1.0.41
 
 Changed:
 
@@ -1016,7 +1016,7 @@ Added:
 
 * Options/Disable Folders In Project Explorer:
 
-###1.0.40
+### 1.0.40
 
 Added:
 
@@ -1044,7 +1044,7 @@ Fixed:
 
 
 
-###1.0.39
+### 1.0.39
 
 Sped up the opening process.
 
@@ -1058,7 +1058,7 @@ Fixed:
 
 * File/Publish: was not working properly with files that have includes that are not in %A_ScriptDir%
 
-###1.0.38
+### 1.0.38
 
 Added: Requested by samardac
 
@@ -1070,7 +1070,7 @@ Changed: Requested by samardac
 
 * Find Replace: Changed the button for Replace In Current Segment to a Checkbox that changes the behavior of the find/replace to keep in the same segment or not.
 
-###1.0.37
+### 1.0.37
 
 Added:
 
@@ -1078,7 +1078,7 @@ Added:
 
 * ComObject Definition AHK-Studio
 
-###1.0.36
+### 1.0.36
 
 Fixed: Reported by samardac
 
@@ -1086,7 +1086,7 @@ Fixed: Reported by samardac
 
 * Jump to
 
-###1.0.35
+### 1.0.35
 
 Fixed: Reported by samardac
 
@@ -1098,7 +1098,7 @@ Fixed: Reported by GeekDude
 
 * Breakpoint Issues
 
-###1.0.34
+### 1.0.34
 
 Fixed:
 
@@ -1114,7 +1114,7 @@ Added: Requested by samardac
 
 * File/Create Segment From Selected: Changed to FileSelectFile so you can add it to a sub-folder
 
-###1.0.33
+### 1.0.33
 
 Added: Requested by samardac improved by toralf
 
@@ -1126,7 +1126,7 @@ Added: Requested by samardac improved by toralf
 
 * Let me know if I broke anything.
 
-###1.0.32
+### 1.0.32
 
 Changed:
 
@@ -1138,7 +1138,7 @@ Changed:
 
 * When I add a new menu item it will be placed in alphabetical order within that menu
 
-###1.0.31
+### 1.0.31
 
 Added: Requested by samardac
 
@@ -1150,7 +1150,7 @@ Added: Requested by samardac
 
 * -Window is not modal
 
-###1.0.30
+### 1.0.30
 
 Fixed: Reported by samardac
 
@@ -1160,7 +1160,7 @@ Fixed: Reported by samardac
 
 * Buttons were not showing in Scratch Pad
 
-###1.0.29
+### 1.0.29
 
 Fixed: Reported by GeekDude
 
@@ -1174,7 +1174,7 @@ Added: Suggested by samardac
 
 * Edit/Find Replace: Replace All
 
-###1.0.28
+### 1.0.28
 
 Fixed:
 
@@ -1200,7 +1200,7 @@ Added:
 
 Edit/Default Project Folder: Set a default project folder.
 
-###1.0.27
+### 1.0.27
 
 Fixed: Reported by samardac
 
@@ -1214,7 +1214,7 @@ Added: Requested by samardac
 
 * Jump To Include
 
-###1.0.26
+### 1.0.26
 
 Fixed: Reported by GeekDude and myself :)
 
@@ -1232,7 +1232,7 @@ Added: Requested by lekc
 
 * Options/Hide Indentation Guides
 
-###1.0.25
+### 1.0.25
 
 Re-Wrote:
 
@@ -1262,7 +1262,7 @@ Fixed: Reported by dsewq1LYJ
 
 * Line numbers when using zoom would be hidden, hit enter to fix
 
-###1.0.24
+### 1.0.24
 
 Added: Suggested by dsewq1LYJ
 
@@ -1270,7 +1270,7 @@ Added: Suggested by dsewq1LYJ
 
 * Options/Auto Close Find: When making a selection from the find window it will close the window.
 
-###1.0.23
+### 1.0.23
 
 Changed: Suggested by a lot of people
 
@@ -1278,7 +1278,7 @@ Changed: Suggested by a lot of people
 
 * Ctrl+H now opens up the help file and displays the proper page rather than having a stand alone page
 
-###1.0.22
+### 1.0.22
 
 Changed: By GeekDude
 
@@ -1296,7 +1296,7 @@ Added:
 
 * -Place that file in the Plugins sub-directory and restart AHK Studio
 
-###1.0.21
+### 1.0.21
 
 Changed: Reported by visionary3
 
@@ -1314,7 +1314,7 @@ Added: Suggested by GeekDude
 
 * File/Auto Update
 
-###1.0.20
+### 1.0.20
 
 Fixed:
 
@@ -1340,7 +1340,7 @@ NOTICE!
 
 * Will download a new version of SciLexer.dll
 
-###1.0.19
+### 1.0.19
 
 Added: Suggested by samardac
 
@@ -1354,7 +1354,7 @@ Added: Suggested by GeekDude
 
 * Disable Auto Indent For Non Ahk Files
 
-###1.0.18
+### 1.0.18
 
 Added:
 
@@ -1362,7 +1362,7 @@ Added:
 
 * Shift+Enter will also trigger Auto Replacement
 
-###1.0.17
+### 1.0.17
 
 Added: Suggested by GeekDude
 
@@ -1370,7 +1370,7 @@ Added: Suggested by GeekDude
 
 * Change the timestamp in Restore Current File
 
-###1.0.16
+### 1.0.16
 
 Added:
 
@@ -1396,7 +1396,7 @@ Added: Suggested by Bkid
 
 * Edit/Custom Case Settings: Add words to replace the default case of commands
 
-###1.0.15
+### 1.0.15
 
 Fixed:
 
@@ -1412,7 +1412,7 @@ Special Menu/Debug:
 
 * Stepping ability
 
-###1.0.14
+### 1.0.14
 
 Fixed:
 
@@ -1434,7 +1434,7 @@ Added: Suggested by Bkid
 
 * If there is no update the button is disabled
 
-###1.0.13
+### 1.0.13
 
 Added: Suggested by Bkid
 
@@ -1458,7 +1458,7 @@ Added: Suggested by lanux128
 
 * Edit/New File Template
 
-###1.0.12
+### 1.0.12
 
 Fixed:
 
@@ -1476,7 +1476,7 @@ Fixed: Reported by lanux128
 
 * If you did not change the currently displayed file it would still update it
 
-###1.0.11
+### 1.0.11
 
 Fixed: Reported by GeekDude
 
@@ -1510,7 +1510,7 @@ Added: Requested by Don_Corleon
 
 * Edit/Debug Settings
 
-###1.0.10
+### 1.0.10
 
 Fixed:
 
@@ -1528,7 +1528,7 @@ Testing:
 
 * Adding additional files to the repo that are not included in the program
 
-###1.0.9
+### 1.0.9
 
 Added: Requested by bgm and huyaowen
 
