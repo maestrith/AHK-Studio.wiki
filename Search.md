@@ -20,7 +20,7 @@ Shows a list of all of the Scintilla Controls and you can choose which one to fo
 Displays a dropdown list of all of the text in that document.
 
 
-##Jump To
+## Jump To
 ### Jump To Class
 Wherever your caret it within a word you can jump to the Class associated with that text.
 ### Jump To First Available
@@ -35,7 +35,7 @@ Wherever your caret it within a word you can jump to the Label associated with t
 If your caret is near a Brace (Either {} or also () <> []) it will place your caret near the matching item.
 ### Jump To Method
 Wherever your caret it within a word you can jump to the Method associated with that text.
-##Omni-Search
+## Omni-Search
 ### Add Function Call
 This will bring up a list of all of your Classes and Functions and insert a call to it in your code.
 ### Bookmark Search
