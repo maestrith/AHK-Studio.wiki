@@ -34,14 +34,14 @@ Re-organize the menus, change hotkeys, and quick access to the options.
 Dialog for entering your Github information.
 
 
-##Backup and Restore
+## Backup and Restore
 ### Full Backup
 When you have your Project working properly you can do a Full Backup and it will get rid of all of the backup files that you have made since the last Full Backup.
 ### One Backup
 Works pretty much the same as Full Backup but removes all previous Full Backups.
 ### Restore Current File
 Brings up a dialog containing all of the backup files of the current Include. You can browse through the list of backed up Includes and then you can restore them to a previous state.
-##Bookmarks
+## Bookmarks
 ### Add Bookmark
 Add a bookmark.
 ### Delete Bookmark
@@ -54,7 +54,7 @@ Jumps to the next bookmark.
 Jumps to the previous bookmark.
 ### Manage Bookmarks
 Opens a dialog so you can manage your bookmarks.
-##Debug
+## Debug
 ### Auto Variable Browser
 Starts Debugging with the Variable Browser automatically open.
 ### Debug Current Script
@@ -73,7 +73,7 @@ Does the Step Out function for debugging.
 Does the Step Over function for debugging.
 ### Stop Debugger
 Debugging: Stops the debugger.
-##Plugins
+## Plugins
 ### Additional Publish
 Similar to Publish but this will also get the lib functions that you do not make an #Include call to.
 ### Backup
@@ -88,7 +88,8 @@ Compiles your script using Unicode 32.  Same as Compile if you use the 32 bit in
 This will download plugins.
 ### Increment Selected
 If you have multiple selections of Value1 it will increment all following selections to Value2, Value3 and so on.
-	### Make One Line
+
+### Make One Line
 Combines all selected lines with a , between them.
 ### Mark All Files For Update
 This will trigger all of your files to save the current state.
@@ -114,7 +115,7 @@ Folds all text that can be folded.
 Plugin: Gets rid of the window caption
 ### Update Repository
 Plugin: Allows you to create and maintain a Github Repository
-##Run As
+## Run As
 ### Run As Ansii
 Executes the current Project using the Ansii binaries.
 ### Run As U32
