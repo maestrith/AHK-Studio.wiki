@@ -7,7 +7,7 @@ Place your created file in the Plugins sub directory and reload AHK Studio.
 
 To get an object for interfacing with AHK Studio
 
-`Studio:=ComObjActive("AHK-Studio")`
+`Studio:=Studio()`
 
 For the rest of the documentation any mention to the object will be called 'Studio'
 
