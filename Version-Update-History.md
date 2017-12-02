@@ -1,3 +1,277 @@
+### 1.003.31
+
+Changed: Requested by niczoom
+
+--WILL download a new version of SciLexer.dll
+
+-;{ and ;
+
+### 1.003.30
+
+Fixed: Reported by derz
+
+-Opening scripts from Explorer with Studio closed would not bring up that script but the previously edited script
+
+Fixed:
+
+-Issue with plugin GUIs looking broken
+
+-MinSize800x600 would color 0x600 as a hex
+
+--Will Download A New Studio.ahk
+
+--Will Download A New SciLexer.dll
+
+Fixed: Reported by Run1e #130
+
+-Words starting with a number (42word) was being colored completely as a number
+
+### 1.003.29
+
+Changed:
+
+-Syntax highlighter works now with spaces after the command so (Gui Add, Button) now works too.
+
+### 1.003.28
+
+Fixed: Reported by Run1e #118
+
+-When adding a new Include with Options/Full Tree on it wouldn't add it into the proper folder
+
+### 1.003.27
+
+Fixed:
+
+-Previous Scripts: Fixed Clean Up Deleted Projects button
+
+-DOWNLOAD! Commands.xml
+
+### 1.003.26
+
+Fixed:
+
+-This Will Download New SciLexer.dll!
+
+-*/ in the middle of a line would break the /*
+
+-Hex numbers would break if you had a partial partial or full hex number and then a non-word character without a space
+
+### 1.003.25
+
+Fixed: Reported by ali80 #126
+
+-Settings window with Alt+Tab and Minimize was causing it to get lost
+
+-Non-English keyboard setups #127 throwing errors and not starting
+
+### 1.003.24
+
+Added: Reported by clu-- (and I'm sure many others) #125
+
+-Options/Force UTF-8: This will force Studio to open and write all files to UTF-8
+
+Fixed:
+
+-Dumb bug I had that was really messing with UTF-8 characters and a lot of other things
+
+Fixed: Reported by Joe Glines
+
+-Check For Edited Files On Focus: Wasn't working
+
+-Themes: Line numbers were not editable
+
+### 1.003.23
+
+Fixed: Reported by ali80
+
+-Continuation Sections: Formatting was getting all messed up and caused errors further down the code if you use /* */
+
+--Will download a new version of SciLexer.dll (if it doesn't close AHK-Studio and delete the file manually)
+
+### 1.003.22
+
+Fixed:
+
+-Forward and Back: When going Back it would lose the Forward history and forget the cursor position
+
+-Jump To First Available: Cursor position issues
+
+### 1.003.21
+
+Added:
+
+-A slight delay for when AutoComplete pops up to help with missing keystrokes Changed to 200ms
+
+-#Include{Space
+
+### 1.003.20
+
+Fixed: Reported by megabugman #114
+
+-Close All: Creates 2 new untitled files
+
+Changed: Reported by megabugman #101
+
+-Removed the -Caption so that the window can be moved
+
+Added: Suggested by megabugman #101
+
+-When you bring up the Omni-Search without a pre-entered prefix it will display Fuzzy Search find Check For Update by typing @CFU
+
+### 1.003.19
+
+Added:
+
+-RCM/Split Control/Direction/Toolbar
+
+Fixed:
+
+-Adding Toolbars used to cause issues when trying to edit them before reloading the script
+
+-Resizing Toolbars had some issues in some cases
+
+Updated:
+
+-lib\\Studio.ahk: Forced files to be encoded in UTF-8
+
+### 1.003.18
+
+Fixed:
+
+-Run As U32/U64: was not saving files before running them.
+
+-Settings: Edit Replacements: Enter was not adding in a new line
+
+Updated:
+
+-lib\\Studio.ahk: XML was acting up.
+
+### 1.003.17
+
+Added: Suggested by Run1e
+
+-Adding ;Startup (Case Sensitive) will add a plugin to the startup of Studio
+
+Fixed:
+
+-Smart Delete: I made some changes and broke it.
+
+Fixed: Reported by Run1e
+
+-Some commands were not being colored correctly
+
+Fixed: Reported by Someone I am sure but I forgot who :( sorry
+
+-Right Click: When Studio is the active window and you are right clicking outside of Studio it was giving a Studio menu
+
+### 1.003.16
+
+Fixed: Reported by megabugman #98
+
+-Right Click Menu: Cut not working
+
+-Split Control then RCM Open Folder not being greyed out in the new control
+
+Fixed: Reported by jsilverstreak #111
+
+-Hide Tray Icon: Was not remembering from run to run
+
+Fixed: Reported by nnnik
+
+-Pressing Delete was not causing the file to be edited
+
+### 1.003.15
+
+Added:
+
+-Completely re-wrote the Settings dialog
+
+--Auto Insert: You can edit when you add a ( it will add the ) or anything you like
+
+--Edit Replacements: Replaces www with World Wide Web or anything you like
+
+--Manage File Types: AHK Studio can only edit text based files and I have added in a few types but if you wish to have other types, you can add them here
+
+--Menus: You can completely change the menus fonts and order
+
+--Options: AHK Studio had quite a few options and this is a way to quickly set them
+
+--Theme: Completely change the theme of AHK Studio
+
+### 1.003.13
+
+Changed: Reported by megabugman
+
+-Omni-Search: Removed the Omni-Search option from Omni-Search
+
+-Zoom causing line numbers to get cropped #108
+
+-Context Menu: items that are not applicable are greyed out #98
+
+-Deleting umlaut characters was causing an issue #97
+
+-Inline commands for hotkeys were not displaying parameters #96
+
+-Odd issue with resizing controls when clicking on Omni-Search #95
+
+-Error message when cancelling a plugin download from menus #93
+
+-Run Selected Text
+
+--Added Run Selected Text to the main code and changed how it works with multiple selected lines #92
+
+--Added Run Code Block to the main code Fixed the SingleInstance issue #91
+
+-Ctrl+R and Ctrl+E were adding odd control characters to the script #90
+
+-Right Click: Selection will not change when right clicking #89
+
+-Double Click on anything like #NoEnv and it will now select the # #88
+
+Fixed:
+
+-Delete/Backspace would go letter by letter when using a single caret.  Multiple carets will still do this.
+
+-If you add a space in the tab previous to the first word of a line it would crash Studi
+
+Added:
+
+-Command Help (F1):
+
+--Directives now work
+
+--Selected words will also work if it is found by AHK Studio
+
+--No need to have the Caret after the Command
+
+### 1.003.12
+
+Fixed: Reported by smarq8
+
+-#Include using %A_LineFile% \"Should\" work
+
+### 1.003.11
+
+Fixed: Reported by many...
+
+-When moving the window to another screen or position and then maximizing it, it \"should\" remember what screen it was on and the last position it was in before maximizing
+
+Removed: Reported by smarq8
+
+-New Scintilla Window: Old code that does not work anymore.
+
+Fixed: Reported by jpack
+
+-Hotkeys with - in them were not working with the Code Explorer and Omni
+
+Added:
+
+-Debugging: You can click on a variable and edit its contents when you are in the proper scope.
+
+Fixed: Reported by Run1e
+
+-Shouldn't save positions at -32000
+
 ### 1.1.19
 
 Changed:
