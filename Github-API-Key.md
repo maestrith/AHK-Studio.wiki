@@ -8,5 +8,7 @@ Give the token a description (Whatever you like)
 * user (All Items checked)
 * delete_repo
 * gist
+
 It will give you a token string that you will need to enter into AHK-Studio.
+
 Keep it safe
