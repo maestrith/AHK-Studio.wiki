@@ -1,6 +1,7 @@
 Hotstrings work a bit differently in AHK-Studio.  They need a bit of extra code.
 
 `
+
 #SingleInstance,Force
 
 ::Testing::
